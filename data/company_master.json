@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-11-30T03:27:30.015319+00:00",
+    "generated_at": "2026-11-30T23:28:51.686727+00:00",
     "source": "EDINETコードリスト",
     "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip",
-    "companies": 11475
+    "companies": 11476
   },
   "companies": [
     {
@@ -15162,7 +15162,7 @@
       "name_en": "Innovation Inc.",
       "name_kana": "カブシキガイシャイノベーション",
       "listing": "上場",
-      "has_consolidated": "無",
+      "has_consolidated": "有",
       "fiscal_year_end": "3月末日",
       "location": "渋谷区渋谷３‐１０‐１３ＴＯＫＹＵＲＥＩＴ渋谷Ｒビル３Ｆ",
       "industry": "情報・通信業",
@@ -69081,6 +69081,20 @@
       "location": "中央区日本橋兜町１番１０号日証館３０５号室",
       "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
       "corporate_number": "1011105004561"
+    },
+    {
+      "edinet_code": "E42484",
+      "sec_code": null,
+      "ticker": null,
+      "name": "一般社団法人メディカルアライアンス",
+      "name_en": null,
+      "name_kana": "イッパンシャダンホウジンメディカルアライアンス",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "港区西新橋３－２５－３３　フロンティア御成門",
+      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": "4010405024507"
     },
     {
       "edinet_code": "E40508",
