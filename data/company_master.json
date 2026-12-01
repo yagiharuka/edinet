@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-11-30T23:28:51.686727+00:00",
+    "generated_at": "2026-12-01T10:56:43.106882+00:00",
     "source": "EDINETコードリスト",
     "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip",
-    "companies": 11476
+    "companies": 11472
   },
   "companies": [
     {
@@ -33537,6 +33537,20 @@
       "corporate_number": "4020001032202"
     },
     {
+      "edinet_code": "E42293",
+      "sec_code": "667A0",
+      "ticker": "667A",
+      "name": "ジャパンホームシールド株式会社",
+      "name_en": "Japan Home Shield Co., Ltd.",
+      "name_kana": "ジャパンホームシールドカブシキガイシャ",
+      "listing": "上場",
+      "has_consolidated": "有",
+      "fiscal_year_end": "2月末日",
+      "location": "墨田区両国二丁目１０番１４号",
+      "industry": "サービス業",
+      "corporate_number": "7010001214120"
+    },
+    {
       "edinet_code": "E33025",
       "sec_code": "66940",
       "ticker": "6694",
@@ -50528,7 +50542,7 @@
       "listing": "上場",
       "has_consolidated": "有",
       "fiscal_year_end": "3月31日",
-      "location": "千代田区内幸町１丁目１番３号",
+      "location": "千代田区内幸町一丁目５番３号",
       "industry": "電気・ガス業",
       "corporate_number": "1010001008825"
     },
@@ -53753,20 +53767,6 @@
       "corporate_number": null
     },
     {
-      "edinet_code": "E32221",
-      "sec_code": null,
-      "ticker": null,
-      "name": "みさき投資株式会社",
-      "name_en": null,
-      "name_kana": "ミサキトウシカブシキガイシャ",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": "千代田区丸の内一丁目４番１号",
-      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
-      "corporate_number": "7010401108137"
-    },
-    {
       "edinet_code": "E08438",
       "sec_code": null,
       "ticker": null,
@@ -55263,20 +55263,6 @@
       "location": "竹原市忠海中町一丁目１番２５号",
       "industry": "食料品",
       "corporate_number": "3240001037171"
-    },
-    {
-      "edinet_code": "E36820",
-      "sec_code": null,
-      "ticker": null,
-      "name": "アング・ワイ・フーン",
-      "name_en": null,
-      "name_kana": "アングワイフーン",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": null,
-      "industry": "個人（非居住者）（組合発行者を除く）",
-      "corporate_number": null
     },
     {
       "edinet_code": "E42343",
@@ -60821,20 +60807,6 @@
       "location": "名古屋市中区錦一丁目１０番２０号",
       "industry": "サービス業",
       "corporate_number": "9180001044664"
-    },
-    {
-      "edinet_code": "E42293",
-      "sec_code": null,
-      "ticker": null,
-      "name": "ジャパンホームシールド株式会社",
-      "name_en": "Japan Home Shield Co., Ltd.",
-      "name_kana": "ジャパンホームシールドカブシキガイシャ",
-      "listing": "非上場",
-      "has_consolidated": "有",
-      "fiscal_year_end": "2月末日",
-      "location": "墨田区両国二丁目１０番１４号",
-      "industry": "サービス業",
-      "corporate_number": "7010001214120"
     },
     {
       "edinet_code": "E05357",
@@ -73857,20 +73829,6 @@
       "corporate_number": null
     },
     {
-      "edinet_code": "E23074",
-      "sec_code": null,
-      "ticker": null,
-      "name": "二宮　五月",
-      "name_en": null,
-      "name_kana": "ニノミヤ　サツキ",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": null,
-      "industry": "個人（組合発行者を除く）",
-      "corporate_number": null
-    },
-    {
       "edinet_code": "E39792",
       "sec_code": null,
       "ticker": null,
@@ -81305,6 +81263,20 @@
       "corporate_number": null
     },
     {
+      "edinet_code": "E42251",
+      "sec_code": null,
+      "ticker": null,
+      "name": "古川　隆太郎",
+      "name_en": null,
+      "name_kana": "フルカワ　リュウタロウ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": null,
+      "industry": "個人（組合発行者を除く）",
+      "corporate_number": null
+    },
+    {
       "edinet_code": "E09958",
       "sec_code": null,
       "ticker": null,
@@ -87303,20 +87275,6 @@
       "name": "大須賀　哲",
       "name_en": null,
       "name_kana": "オオスカ　テツ",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": null,
-      "industry": "個人（組合発行者を除く）",
-      "corporate_number": null
-    },
-    {
-      "edinet_code": "E32716",
-      "sec_code": null,
-      "ticker": null,
-      "name": "大須賀　康人",
-      "name_en": null,
-      "name_kana": "オオスガ　ヤスヒト",
       "listing": null,
       "has_consolidated": null,
       "fiscal_year_end": null,
@@ -94765,20 +94723,6 @@
       "name": "市川　聡",
       "name_en": null,
       "name_kana": "イチカワ　サトシ",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": null,
-      "industry": "個人（組合発行者を除く）",
-      "corporate_number": null
-    },
-    {
-      "edinet_code": "E37210",
-      "sec_code": null,
-      "ticker": null,
-      "name": "市瀬　一浩",
-      "name_en": null,
-      "name_kana": "イチノセ　カズヒロ",
       "listing": null,
       "has_consolidated": null,
       "fiscal_year_end": null,
@@ -103005,20 +102949,6 @@
       "corporate_number": null
     },
     {
-      "edinet_code": "E30365",
-      "sec_code": null,
-      "ticker": null,
-      "name": "東　行男",
-      "name_en": null,
-      "name_kana": "アズマ　ユキオ",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": null,
-      "industry": "個人（組合発行者を除く）",
-      "corporate_number": null
-    },
-    {
       "edinet_code": "E01073",
       "sec_code": null,
       "ticker": null,
@@ -103280,7 +103210,7 @@
       "listing": "非上場",
       "has_consolidated": "無",
       "fiscal_year_end": "3月31日",
-      "location": "千代田区内幸町１丁目１番３号",
+      "location": "千代田区内幸町一丁目５番３号",
       "industry": "電気・ガス業",
       "corporate_number": "3010001166927"
     },
@@ -103294,7 +103224,7 @@
       "listing": "非上場",
       "has_consolidated": "有",
       "fiscal_year_end": "3月31日",
-      "location": "千代田区内幸町１丁目１番３号",
+      "location": "千代田区内幸町一丁目５番３号",
       "industry": "電気・ガス業",
       "corporate_number": "3010001204364"
     },
@@ -122605,6 +122535,20 @@
       "corporate_number": "7010401188724"
     },
     {
+      "edinet_code": "E42425",
+      "sec_code": null,
+      "ticker": null,
+      "name": "株式会社ＣＲＹＬ",
+      "name_en": null,
+      "name_kana": "カブシキガイシャクリル",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "港区西新橋３－１３－３　ＢＩＺＣＯＲＥ西新橋１３階",
+      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": "3010401195187"
+    },
+    {
       "edinet_code": "E32266",
       "sec_code": null,
       "ticker": null,
@@ -137501,20 +137445,6 @@
       "corporate_number": null
     },
     {
-      "edinet_code": "E37301",
-      "sec_code": null,
-      "ticker": null,
-      "name": "立川　弘幸",
-      "name_en": null,
-      "name_kana": "タチカワ　ヒロユキ",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": null,
-      "industry": "個人（組合発行者を除く）",
-      "corporate_number": null
-    },
-    {
       "edinet_code": "E27166",
       "sec_code": null,
       "ticker": null,
@@ -149723,20 +149653,6 @@
       "corporate_number": "1120001055006"
     },
     {
-      "edinet_code": "E25610",
-      "sec_code": null,
-      "ticker": null,
-      "name": "黒谷　純久",
-      "name_en": null,
-      "name_kana": "クロタニ　スミヒサ",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": null,
-      "industry": "個人（組合発行者を除く）",
-      "corporate_number": null
-    },
-    {
       "edinet_code": "E35707",
       "sec_code": null,
       "ticker": null,
@@ -152369,6 +152285,20 @@
       "corporate_number": null
     },
     {
+      "edinet_code": "E32221",
+      "sec_code": null,
+      "ticker": null,
+      "name": "Ｄａｗｎｆｉｅｌｄ　Ｃａｐｉｔａｌ株式会社",
+      "name_en": null,
+      "name_kana": "ドーンフィールドキャピタルカブシキガイシャ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "渋谷区恵比寿南三丁目１番１号",
+      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": "7010401108137"
+    },
+    {
       "edinet_code": "E36396",
       "sec_code": null,
       "ticker": null,
@@ -154371,6 +154301,20 @@
       "corporate_number": "1010401136556"
     },
     {
+      "edinet_code": "E04475",
+      "sec_code": null,
+      "ticker": null,
+      "name": "ＪＣＯＭ株式会社",
+      "name_en": null,
+      "name_kana": "ジェイコムカブシキガイシャ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "千代田区丸の内一丁目８番１号",
+      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": "1010001132055"
+    },
+    {
       "edinet_code": "E24568",
       "sec_code": null,
       "ticker": null,
@@ -154761,20 +154705,6 @@
       "location": "横浜市戸塚区前田町１００番地",
       "industry": "電気機器",
       "corporate_number": "4020001007328"
-    },
-    {
-      "edinet_code": "E33116",
-      "sec_code": null,
-      "ticker": null,
-      "name": "ＫＩＮＧＤＯＭ　ＣＡＰＩＴＡＬ　ＲＥＳＯＵＲＣＥＳ　ＬＩＭＩＴＥＤ",
-      "name_en": null,
-      "name_kana": "キングダム　キャピタル　リソーシス　リミテッド",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": "２６３　Ｍａｉｎ　Ｓｔｒｅｅｔ　Ｐ．Ｏ．Ｂｏｘ　２１９６　Ｒｏａｄ　Ｔｏｗｎ　Ｔｏｒｔｏｌａ　Ｂｒｉｔｉｓｈ　Ｖｉｒｇｉｎ　Ｉｓｌａｎｄ",
-      "industry": "外国法人・組合（有価証券報告書等の提出義務者以外）",
-      "corporate_number": null
     },
     {
       "edinet_code": "E02590",
@@ -160389,6 +160319,20 @@
       "location": "豊中市中桜塚３丁目２番２１号",
       "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
       "corporate_number": "1120901039347"
+    },
+    {
+      "edinet_code": "E40963",
+      "sec_code": null,
+      "ticker": null,
+      "name": "Ｙｏｒｋ　ＧＰ　Ｌｔｄ．",
+      "name_en": null,
+      "name_kana": "ヨーク　ジーピー　リミテッド",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "Ｕｇｌａｎｄ　Ｈｏｕｓｅ，　Ｓｏｕｔｈ　Ｃｈｕｒｃｈ　Ｓｔｒｅｅｔ，　Ｇｅｏｒｇｅ　Ｔｏｗｎ，　Ｇｒａｎｄ　Ｃａｙｍａｎ，　ＫＹ１－１１０４，　Ｃａｙｍａｎ　Ｉｓｌａｎｄｓ",
+      "industry": "外国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": null
     },
     {
       "edinet_code": "E35696",
