@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-01T10:56:43.106882+00:00",
+    "generated_at": "2026-12-02T08:06:40.116324+00:00",
     "source": "EDINETコードリスト",
     "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip",
-    "companies": 11472
+    "companies": 11475
   },
   "companies": [
     {
@@ -45986,9 +45986,9 @@
       "edinet_code": "E04946",
       "sec_code": "85660",
       "ticker": "8566",
-      "name": "リコーリース株式会社",
-      "name_en": "RICOH LEASING COMPANY,LTD.",
-      "name_kana": "リコーリースカブシキガイシャ",
+      "name": "リトレス株式会社",
+      "name_en": "RITRES Co., Ltd.",
+      "name_kana": "リトレスカブシキガイシャ",
       "listing": "上場",
       "has_consolidated": "有",
       "fiscal_year_end": "3月31日",
@@ -63399,6 +63399,20 @@
       "corporate_number": null
     },
     {
+      "edinet_code": "E22584",
+      "sec_code": null,
+      "ticker": null,
+      "name": "トンファイナンス　ビーブイ",
+      "name_en": null,
+      "name_kana": "トンファイナンス　ビーブイ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "アムステルダム１０１１ＡＢ、デ　ルイターカーデ１２０",
+      "industry": "外国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": null
+    },
+    {
       "edinet_code": "E03842",
       "sec_code": null,
       "ticker": null,
@@ -66435,20 +66449,6 @@
       "location": "大阪市西区南堀江二丁目７番４号",
       "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
       "corporate_number": "8120001231376"
-    },
-    {
-      "edinet_code": "E30727",
-      "sec_code": null,
-      "ticker": null,
-      "name": "ホワイト　ナイト　インベストメント　リミテッド",
-      "name_en": null,
-      "name_kana": "ホワイト　ナイト　インベストメント　リミテッド",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": "セイシェル共和国、マヘ島、プロビデンス　インダストリアル　エステート、私書箱５０５号、ドゥ　チッポラ通り、ナンバー４ディーイーケーケーハウス１階",
-      "industry": "外国法人・組合（有価証券報告書等の提出義務者以外）",
-      "corporate_number": null
     },
     {
       "edinet_code": "E32478",
@@ -82201,6 +82201,20 @@
       "corporate_number": "9010003040513"
     },
     {
+      "edinet_code": "E41710",
+      "sec_code": null,
+      "ticker": null,
+      "name": "合同会社瀧事務所",
+      "name_en": null,
+      "name_kana": "ゴウドウガイシャタキジムショ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "静岡市清水区谷津町１丁目１０７５番地",
+      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": "1080003002852"
+    },
+    {
       "edinet_code": "E38064",
       "sec_code": null,
       "ticker": null,
@@ -84657,20 +84671,6 @@
       "name": "城戸　善浩",
       "name_en": null,
       "name_kana": "キド　ヨシヒロ",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": null,
-      "industry": "個人（組合発行者を除く）",
-      "corporate_number": null
-    },
-    {
-      "edinet_code": "E25063",
-      "sec_code": null,
-      "ticker": null,
-      "name": "城戸　恵子",
-      "name_en": null,
-      "name_kana": "キド　ケイコ",
       "listing": null,
       "has_consolidated": null,
       "fiscal_year_end": null,
@@ -90719,6 +90719,20 @@
       "name": "小熊　千惠子",
       "name_en": null,
       "name_kana": "オグマ　チエコ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": null,
+      "industry": "個人（組合発行者を除く）",
+      "corporate_number": null
+    },
+    {
+      "edinet_code": "E41731",
+      "sec_code": null,
+      "ticker": null,
+      "name": "小熊　浩典",
+      "name_en": null,
+      "name_kana": "オグマ　ヒロノリ",
       "listing": null,
       "has_consolidated": null,
       "fiscal_year_end": null,
@@ -100413,6 +100427,20 @@
       "location": "中央区日本橋小網町１８番２０－９０１号",
       "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
       "corporate_number": "7010002024510"
+    },
+    {
+      "edinet_code": "E42481",
+      "sec_code": null,
+      "ticker": null,
+      "name": "有限会社プルミエ",
+      "name_en": null,
+      "name_kana": "ユウゲンガイシャプルミエ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "松戸市東松戸３－６－１２",
+      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": "5040002048459"
     },
     {
       "edinet_code": "E24603",
@@ -131943,20 +131971,6 @@
       "corporate_number": null
     },
     {
-      "edinet_code": "E32976",
-      "sec_code": null,
-      "ticker": null,
-      "name": "澤井　光郎",
-      "name_en": null,
-      "name_kana": "サワイ　ミツオ",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": null,
-      "industry": "個人（組合発行者を除く）",
-      "corporate_number": null
-    },
-    {
       "edinet_code": "E32977",
       "sec_code": null,
       "ticker": null,
@@ -147231,6 +147245,20 @@
       "corporate_number": null
     },
     {
+      "edinet_code": "E41746",
+      "sec_code": null,
+      "ticker": null,
+      "name": "静岡キャピタル株式会社",
+      "name_en": null,
+      "name_kana": "シズオカキャピタルカブシキガイシャ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "静岡市清水区草薙北２番１号",
+      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": "1080001008364"
+    },
+    {
       "edinet_code": "E04113",
       "sec_code": null,
       "ticker": null,
@@ -147825,6 +147853,34 @@
       "name": "馬場邦明",
       "name_en": null,
       "name_kana": "ババクニアキ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": null,
+      "industry": "個人（組合発行者を除く）",
+      "corporate_number": null
+    },
+    {
+      "edinet_code": "E42482",
+      "sec_code": null,
+      "ticker": null,
+      "name": "馬渕　壽道",
+      "name_en": null,
+      "name_kana": "マブチ　ヒサミチ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": null,
+      "industry": "個人（組合発行者を除く）",
+      "corporate_number": null
+    },
+    {
+      "edinet_code": "E42483",
+      "sec_code": null,
+      "ticker": null,
+      "name": "馬渕　誠也",
+      "name_en": null,
+      "name_kana": "マブチ　セイヤ",
       "listing": null,
       "has_consolidated": null,
       "fiscal_year_end": null,
@@ -157433,20 +157489,6 @@
       "has_consolidated": null,
       "fiscal_year_end": null,
       "location": "香港、セントラル、ワン・コンノート・プレイス、ジャーディン・ハウス、３０階",
-      "industry": "外国法人・組合（有価証券報告書等の提出義務者以外）",
-      "corporate_number": null
-    },
-    {
-      "edinet_code": "E37225",
-      "sec_code": null,
-      "ticker": null,
-      "name": "Ｒｅａｐｒａ　Ｖｅｎｔｕｒｅｓ　Ｐｔｅ．　Ｌｔｄ．",
-      "name_en": null,
-      "name_kana": "リープラベンチャーズピーティーイーリミテッド",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": "３２８　Ｎｏｔｒｈ　Ｂｒｉｄｇｅ　Ｒｏａｄ，＃０２－２０，Ｒａｆｆｌｅｓ　Ｓｈｏｐｐｉｎｇ　Ａｒｃａｄｅ　Ｓｉｎｇａｐｏｒｅ　１８８７１９",
       "industry": "外国法人・組合（有価証券報告書等の提出義務者以外）",
       "corporate_number": null
     },
