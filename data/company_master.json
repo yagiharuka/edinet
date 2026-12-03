@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-02T17:27:56.698912+00:00",
+    "generated_at": "2026-12-03T12:43:44.462742+00:00",
     "source": "EDINETコードリスト",
     "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip",
     "companies": 11475
@@ -28444,13 +28444,13 @@
       "edinet_code": "E30120",
       "sec_code": "60860",
       "ticker": "6086",
-      "name": "シンメンテホールディングス株式会社",
-      "name_en": "Shin Maint Holdings Co.,Ltd.",
-      "name_kana": "シンメンテホールディングスカブシキガイシャ",
+      "name": "三機シンメンテホールディングス株式会社",
+      "name_en": "SANKI Shin Maint Holdings Co.,Ltd.",
+      "name_kana": "サンキシンメンテホールディングスカブシキガイシャ",
       "listing": "上場",
-      "has_consolidated": "無",
+      "has_consolidated": "有",
       "fiscal_year_end": "2月末日",
-      "location": "品川区東大井二丁目１３番８号",
+      "location": "品川区東品川四丁目１２番６号",
       "industry": "サービス業",
       "corporate_number": "3010701013924"
     },
@@ -33605,6 +33605,20 @@
       "location": "大阪市淀川区塚本一丁目１５番２７号",
       "industry": "電気機器",
       "corporate_number": "4120001216273"
+    },
+    {
+      "edinet_code": "E42285",
+      "sec_code": "669A0",
+      "ticker": "669A",
+      "name": "Ｍ＆Ａロイヤルアドバイザリー株式会社",
+      "name_en": null,
+      "name_kana": "エムアンドエーロイヤルアドバイザリーカブシキガイシャ",
+      "listing": "上場",
+      "has_consolidated": "無",
+      "fiscal_year_end": "10月末日",
+      "location": "東京都千代田区丸の内一丁目８ー３丸の内トラストタワー本館２０階",
+      "industry": "サービス業",
+      "corporate_number": "2010001222945"
     },
     {
       "edinet_code": "E01765",
@@ -40064,9 +40078,9 @@
       "edinet_code": "E03316",
       "sec_code": "76060",
       "ticker": "7606",
-      "name": "株式会社ユナイテッドアローズ",
-      "name_en": "UNITED ARROWS LTD.",
-      "name_kana": "カブシキガイシャユナイテッドアローズ",
+      "name": "株式会社ＴＡＢＡＹＡホールディングス",
+      "name_en": "TABAYA HOLDINGS Co., Ltd.",
+      "name_kana": "カブシキガイシャタバヤホールディングス",
       "listing": "上場",
       "has_consolidated": "有",
       "fiscal_year_end": "3月31日",
@@ -40624,11 +40638,11 @@
       "edinet_code": "E35766",
       "sec_code": "76950",
       "ticker": "7695",
-      "name": "株式会社交換できるくん",
-      "name_en": "koukandekirukun, Inc.",
-      "name_kana": "カブシキガイシャコウカンデキルクン",
+      "name": "リフォームテクノロジー株式会社",
+      "name_en": "Reform Technology , Inc.",
+      "name_kana": "リフォームテクノロジーカブシキガイシャ",
       "listing": "上場",
-      "has_consolidated": "無",
+      "has_consolidated": "有",
       "fiscal_year_end": "3月31日",
       "location": "渋谷区東一丁目２６番２０号",
       "industry": "サービス業",
@@ -54437,6 +54451,20 @@
       "location": "米国、９５０５１、カリフォルニア州、サンタ・クララ、スティーブンス・クリーク・ブルバード５３０１",
       "industry": "外国法人・組合",
       "corporate_number": null
+    },
+    {
+      "edinet_code": "E42508",
+      "sec_code": null,
+      "ticker": null,
+      "name": "アストリス・ファイナンシャル・アドバイザリー合同会社",
+      "name_en": null,
+      "name_kana": "アストリスファイナンシャルアドバイザリーゴウドウガイシャ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "中央区日本橋兜町６－５　兜町第６平和ビル３階",
+      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": "8010003053029"
     },
     {
       "edinet_code": "E41146",
@@ -68425,20 +68453,6 @@
       "corporate_number": null
     },
     {
-      "edinet_code": "E21671",
-      "sec_code": null,
-      "ticker": null,
-      "name": "レオス・キャピタルワークス株式会社",
-      "name_en": null,
-      "name_kana": "レオスキャピタルワークスカブシキガイシャ",
-      "listing": "非上場",
-      "has_consolidated": "有",
-      "fiscal_year_end": "3月31日",
-      "location": "千代田区丸の内一丁目１１番１号",
-      "industry": "証券、商品先物取引業",
-      "corporate_number": "1010001082655"
-    },
-    {
       "edinet_code": "E39488",
       "sec_code": null,
       "ticker": null,
@@ -73183,6 +73197,20 @@
       "location": "港区芝浦二丁目１５番４号",
       "industry": "機械",
       "corporate_number": "6010401021159"
+    },
+    {
+      "edinet_code": "E20454",
+      "sec_code": null,
+      "ticker": null,
+      "name": "中野商店株式会社",
+      "name_en": null,
+      "name_kana": "ナカノショウテンカブシキガイシャ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "芦屋市六麓荘町１１番１号",
+      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": "3140001046067"
     },
     {
       "edinet_code": "E41585",
@@ -81259,7 +81287,7 @@
       "has_consolidated": null,
       "fiscal_year_end": null,
       "location": null,
-      "industry": "個人（組合発行者を除く）",
+      "industry": "個人（非居住者）（組合発行者を除く）",
       "corporate_number": null
     },
     {
@@ -85278,6 +85306,20 @@
       "fiscal_year_end": null,
       "location": null,
       "industry": "個人（組合発行者を除く）",
+      "corporate_number": null
+    },
+    {
+      "edinet_code": "E32896",
+      "sec_code": null,
+      "ticker": null,
+      "name": "増山　太郎",
+      "name_en": null,
+      "name_kana": "マスヤマ　タロウ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": null,
+      "industry": "個人（非居住者）（組合発行者を除く）",
       "corporate_number": null
     },
     {
@@ -102949,6 +102991,20 @@
       "corporate_number": null
     },
     {
+      "edinet_code": "E32542",
+      "sec_code": null,
+      "ticker": null,
+      "name": "東　時生",
+      "name_en": null,
+      "name_kana": "アヅマ　トキセイ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": null,
+      "industry": "個人（組合発行者を除く）",
+      "corporate_number": null
+    },
+    {
       "edinet_code": "E33705",
       "sec_code": null,
       "ticker": null,
@@ -105321,6 +105377,20 @@
       "name": "柴田　高幸",
       "name_en": null,
       "name_kana": "シバタ　タカユキ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": null,
+      "industry": "個人（組合発行者を除く）",
+      "corporate_number": null
+    },
+    {
+      "edinet_code": "E42205",
+      "sec_code": null,
+      "ticker": null,
+      "name": "柴田雄平",
+      "name_en": null,
+      "name_kana": "シバタユウヘイ",
       "listing": null,
       "has_consolidated": null,
       "fiscal_year_end": null,
@@ -113183,20 +113253,6 @@
       "corporate_number": "3010001261975"
     },
     {
-      "edinet_code": "E36921",
-      "sec_code": null,
-      "ticker": null,
-      "name": "株式会社バードアイ",
-      "name_en": null,
-      "name_kana": "カブシキガイシャバードアイ",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": "品川区上大崎４－１－１－２７０５",
-      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
-      "corporate_number": "5011001109881"
-    },
-    {
       "edinet_code": "E04340",
       "sec_code": null,
       "ticker": null,
@@ -116975,20 +117031,6 @@
       "location": "京都市中京区烏丸通二条下ル秋野々町５１８番地",
       "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
       "corporate_number": "7130001003123"
-    },
-    {
-      "edinet_code": "E31207",
-      "sec_code": null,
-      "ticker": null,
-      "name": "株式会社冨田医療研究所",
-      "name_en": null,
-      "name_kana": "カブシキガイシャトミタイリョウシンリョウジョ",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": "渋谷区恵比寿西一丁目１８番３号",
-      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
-      "corporate_number": "8011001073588"
     },
     {
       "edinet_code": "E41690",
@@ -122680,9 +122722,9 @@
       "ticker": null,
       "name": "株式会社ＤＮＡチップ研究所",
       "name_en": "DNA Chip Reserch Inc.",
-      "name_kana": "カブシキガイシャディエヌエイチップケンキュショ",
+      "name_kana": "カブシキガイシャディエヌエイチップケンキュウショ",
       "listing": "非上場",
-      "has_consolidated": "無",
+      "has_consolidated": "有",
       "fiscal_year_end": "3月31日",
       "location": "川崎市中原区新丸子東３丁目１２００",
       "industry": "サービス業",
@@ -137459,20 +137501,6 @@
       "corporate_number": null
     },
     {
-      "edinet_code": "E27166",
-      "sec_code": null,
-      "ticker": null,
-      "name": "立川　雅尉",
-      "name_en": null,
-      "name_kana": "タチカワ　マサヤス",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": null,
-      "industry": "個人（組合発行者を除く）",
-      "corporate_number": null
-    },
-    {
       "edinet_code": "E37467",
       "sec_code": null,
       "ticker": null,
@@ -138515,20 +138543,6 @@
       "name": "繁澤　潤一郎",
       "name_en": null,
       "name_kana": "ハンザワ　ジュンイチロウ",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": null,
-      "industry": "個人（組合発行者を除く）",
-      "corporate_number": null
-    },
-    {
-      "edinet_code": "E37211",
-      "sec_code": null,
-      "ticker": null,
-      "name": "織田　一彰",
-      "name_en": null,
-      "name_kana": "オダ　カズアキ",
       "listing": null,
       "has_consolidated": null,
       "fiscal_year_end": null,
@@ -153433,20 +153447,6 @@
       "corporate_number": null
     },
     {
-      "edinet_code": "E33711",
-      "sec_code": null,
-      "ticker": null,
-      "name": "ＨＡＮＡＴＯＵＲ　ＳＥＲＶＩＣＥ　ＩＮＣ．",
-      "name_en": null,
-      "name_kana": "ハナツアー　サービス　インク",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": "大韓民国ソウル市鍾路区仁寺洞５ギル４１",
-      "industry": "外国法人・組合（有価証券報告書等の提出義務者以外）",
-      "corporate_number": null
-    },
-    {
       "edinet_code": "E27584",
       "sec_code": null,
       "ticker": null,
@@ -154660,7 +154660,7 @@
       "listing": null,
       "has_consolidated": null,
       "fiscal_year_end": null,
-      "location": "１０３－１５７，ＡＬ　ＭＡＲＡＲＡＬ，ＭＡＲＡＲＲ，ＤＵＢＡＩ，ＵＡＥ",
+      "location": "Ｏｆｆｉｃｅ　Ｎｏ．６０７－０６１，　ｏｗｎｅｄ　ｂｙ　Ｓａｉｆ　Ａｈｍａｄ　Ｓａｉｆ　Ｂｅｌｈａｓａ　Ｂｕｒ　Ｄｕｂａｉ　Ａｌ　Ｂａｒｓｈａ　Ｆｉｒｓｔ　Ｄｕｂａｉ　ＵＡＥ",
       "industry": "外国法人・組合（有価証券報告書等の提出義務者以外）",
       "corporate_number": null
     },
@@ -155447,20 +155447,6 @@
       "location": "米国、ニューヨーク州、ニューヨーク、タイムズ・スクエア７、４３階",
       "industry": "外国法人・組合（有価証券報告書等の提出義務者以外）",
       "corporate_number": null
-    },
-    {
-      "edinet_code": "E42285",
-      "sec_code": null,
-      "ticker": null,
-      "name": "Ｍ＆Ａロイヤルアドバイザリー株式会社",
-      "name_en": null,
-      "name_kana": "エムアンドエーロイヤルアドバイザリーカブシキガイシャ",
-      "listing": "非上場",
-      "has_consolidated": "無",
-      "fiscal_year_end": "10月末日",
-      "location": "東京都千代田区丸の内一丁目８ー３丸の内トラストタワー本館２０階",
-      "industry": "サービス業",
-      "corporate_number": "2010001222945"
     },
     {
       "edinet_code": "E31893",
@@ -157813,6 +157799,20 @@
       "location": "千代田区丸の内一丁目１１番１号",
       "industry": "証券、商品先物取引業",
       "corporate_number": "8010001243663"
+    },
+    {
+      "edinet_code": "E21671",
+      "sec_code": null,
+      "ticker": null,
+      "name": "ＳＢＩレオス・キャピタルワークス株式会社",
+      "name_en": "SBI Rheos Capital Works, Inc.",
+      "name_kana": "エスビーアイレオスキャピタルワークスカブシキガイシャ",
+      "listing": "非上場",
+      "has_consolidated": "有",
+      "fiscal_year_end": "3月31日",
+      "location": "千代田区丸の内一丁目１１番１号",
+      "industry": "証券、商品先物取引業",
+      "corporate_number": "1010001082655"
     },
     {
       "edinet_code": "E35850",
