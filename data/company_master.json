@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-07T03:31:52.984037+00:00",
+    "generated_at": "2026-12-07T23:53:50.448685+00:00",
     "source": "EDINETコードリスト",
     "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip",
-    "companies": 11483
+    "companies": 11480
   },
   "companies": [
     {
@@ -49574,7 +49574,7 @@
       "name_en": "Sumasapo Inc.",
       "name_kana": "カブシキガイシャスマサポ",
       "listing": "上場",
-      "has_consolidated": "無",
+      "has_consolidated": "有",
       "fiscal_year_end": "9月末日",
       "location": "中央区日本橋３－６－２",
       "industry": "サービス業",
@@ -75117,20 +75117,6 @@
       "corporate_number": null
     },
     {
-      "edinet_code": "E37323",
-      "sec_code": null,
-      "ticker": null,
-      "name": "伊藤　智之",
-      "name_en": null,
-      "name_kana": "イトウ　サトシ",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": null,
-      "industry": "個人（組合発行者を除く）",
-      "corporate_number": null
-    },
-    {
       "edinet_code": "E36205",
       "sec_code": null,
       "ticker": null,
@@ -99785,6 +99771,20 @@
       "corporate_number": "8500002017001"
     },
     {
+      "edinet_code": "E23977",
+      "sec_code": null,
+      "ticker": null,
+      "name": "有限会社　Ｋ．フォレスト",
+      "name_en": null,
+      "name_kana": "ユウゲンガイシャ　ケー　フォレスト",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "武蔵野市吉祥寺本町一丁目３１番１２号",
+      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": "8012402017613"
+    },
+    {
       "edinet_code": "E11094",
       "sec_code": null,
       "ticker": null,
@@ -116627,6 +116627,20 @@
       "corporate_number": "7010001025047"
     },
     {
+      "edinet_code": "E31561",
+      "sec_code": null,
+      "ticker": null,
+      "name": "株式会社中島産業",
+      "name_en": null,
+      "name_kana": "カブシキカイシャナカシマサンギョウ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "姫路市飾東町塩崎４２８番地",
+      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": "6140001060346"
+    },
+    {
       "edinet_code": "E30060",
       "sec_code": null,
       "ticker": null,
@@ -123863,20 +123877,6 @@
       "location": "目黒区八雲四丁目８番１９号",
       "industry": "その他金融業",
       "corporate_number": "9010001256292"
-    },
-    {
-      "edinet_code": "E37190",
-      "sec_code": null,
-      "ticker": null,
-      "name": "株式会社ＪＲ東日本情報システム",
-      "name_en": null,
-      "name_kana": "カブシキガイシャジェイアールヒガシニホンジョウホウシステム",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": "新宿区大久保三丁目８番２号　新宿ガーデンタワー７階",
-      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
-      "corporate_number": "8011001009773"
     },
     {
       "edinet_code": "E37724",
@@ -131137,20 +131137,6 @@
       "name": "清原　雅人",
       "name_en": null,
       "name_kana": "キヨハラ　マサト",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": null,
-      "industry": "個人（組合発行者を除く）",
-      "corporate_number": null
-    },
-    {
-      "edinet_code": "E37209",
-      "sec_code": null,
-      "ticker": null,
-      "name": "清川　悦男",
-      "name_en": null,
-      "name_kana": "キヨカワ　エツオ",
       "listing": null,
       "has_consolidated": null,
       "fiscal_year_end": null,
@@ -146713,20 +146699,6 @@
       "corporate_number": null
     },
     {
-      "edinet_code": "E34325",
-      "sec_code": null,
-      "ticker": null,
-      "name": "阪上　正章",
-      "name_en": null,
-      "name_kana": "サカガミ　マサアキ",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": null,
-      "industry": "個人（組合発行者を除く）",
-      "corporate_number": null
-    },
-    {
       "edinet_code": "E14207",
       "sec_code": null,
       "ticker": null,
@@ -147441,20 +147413,6 @@
       "corporate_number": null
     },
     {
-      "edinet_code": "E34424",
-      "sec_code": null,
-      "ticker": null,
-      "name": "頃安　雅樹",
-      "name_en": null,
-      "name_kana": "コロヤス　マサキ",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": null,
-      "industry": "個人（組合発行者を除く）",
-      "corporate_number": null
-    },
-    {
       "edinet_code": "E39317",
       "sec_code": null,
       "ticker": null,
@@ -148119,20 +148077,6 @@
       "name": "高橋　健",
       "name_en": null,
       "name_kana": "タカハシ　ケン",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": null,
-      "industry": "個人（組合発行者を除く）",
-      "corporate_number": null
-    },
-    {
-      "edinet_code": "E34131",
-      "sec_code": null,
-      "ticker": null,
-      "name": "高橋　克実",
-      "name_en": null,
-      "name_kana": "タカハシ　カツミ",
       "listing": null,
       "has_consolidated": null,
       "fiscal_year_end": null,
@@ -155027,6 +154971,20 @@
       "location": "大田区久が原６－８－１６",
       "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
       "corporate_number": "3010801028558"
+    },
+    {
+      "edinet_code": "E42491",
+      "sec_code": null,
+      "ticker": null,
+      "name": "ＫＳＧ株式会社",
+      "name_en": null,
+      "name_kana": "ケーエスジーカブシキガイシャ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "千代田区神田小川町１丁目４番地",
+      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": "7010001015964"
     },
     {
       "edinet_code": "E37937",
