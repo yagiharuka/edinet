@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-06T03:16:32.497050+00:00",
+    "generated_at": "2026-12-07T03:31:52.984037+00:00",
     "source": "EDINETコードリスト",
     "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip",
-    "companies": 11478
+    "companies": 11483
   },
   "companies": [
     {
@@ -11893,20 +11893,6 @@
       "corporate_number": "2180001116676"
     },
     {
-      "edinet_code": "E32381",
-      "sec_code": "35440",
-      "ticker": "3544",
-      "name": "サツドラホールディングス株式会社",
-      "name_en": null,
-      "name_kana": "サツドラホールディングスカブシキガイシャ",
-      "listing": "上場",
-      "has_consolidated": "有",
-      "fiscal_year_end": "5月15日",
-      "location": "札幌市東区北八条東四丁目１番２０号",
-      "industry": "小売業",
-      "corporate_number": "6430001072213"
-    },
-    {
       "edinet_code": "E32592",
       "sec_code": "35470",
       "ticker": "3547",
@@ -16754,10 +16740,10 @@
       "edinet_code": "E36366",
       "sec_code": "41780",
       "ticker": "4178",
-      "name": "株式会社Ｓｈａｒｉｎｇ　Ｉｎｎｏｖａｔｉｏｎｓ",
+      "name": "株式会社Ｃｏｎｃｅｒｔｏ　Ｔｅｃｈｎｏｌｏｇｉｅｓ",
       "name_en": null,
-      "name_kana": "カブシキカイシャシェアリングイノベーションズ",
-      "listing": "上場",
+      "name_kana": "カブシキカイシャコンチェルトテクノロジーズ",
+      "listing": "非上場",
       "has_consolidated": "有",
       "fiscal_year_end": "12月31日",
       "location": "渋谷区恵比寿四丁目２０番３号",
@@ -59297,6 +59283,20 @@
       "corporate_number": null
     },
     {
+      "edinet_code": "E42375",
+      "sec_code": null,
+      "ticker": null,
+      "name": "コバルトインベストメント株式会社",
+      "name_en": null,
+      "name_kana": "コバルトインベストメントカブシキガイシャ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "千代田区丸の内一丁目６番１号",
+      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": "8010001184065"
+    },
+    {
       "edinet_code": "E02413",
       "sec_code": null,
       "ticker": null,
@@ -59729,6 +59729,20 @@
       "location": "渋谷区恵比寿４－２０－１",
       "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
       "corporate_number": "4011001040690"
+    },
+    {
+      "edinet_code": "E32381",
+      "sec_code": null,
+      "ticker": null,
+      "name": "サツドラホールディングス株式会社",
+      "name_en": null,
+      "name_kana": "サツドラホールディングスカブシキガイシャ",
+      "listing": "非上場",
+      "has_consolidated": "有",
+      "fiscal_year_end": "5月15日",
+      "location": "札幌市東区北八条東四丁目１番２０号",
+      "industry": "小売業",
+      "corporate_number": "6430001072213"
     },
     {
       "edinet_code": "E05809",
@@ -96285,6 +96299,20 @@
       "corporate_number": null
     },
     {
+      "edinet_code": "E42386",
+      "sec_code": null,
+      "ticker": null,
+      "name": "思遠株式会社",
+      "name_en": null,
+      "name_kana": "シエンカブシキガイシャ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "文京区本郷四丁目１５番３－４０１号",
+      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": "9011101107534"
+    },
+    {
       "edinet_code": "E40718",
       "sec_code": null,
       "ticker": null,
@@ -122801,6 +122829,20 @@
       "corporate_number": "1011401013035"
     },
     {
+      "edinet_code": "E42477",
+      "sec_code": null,
+      "ticker": null,
+      "name": "株式会社Ｄｅｅｐ　Ｇｒｏｗｔｈ　Ｐａｒｔｎｅｒｓ",
+      "name_en": null,
+      "name_kana": "カブシキガイシャディープグロースパートナーズ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "渋谷区恵比寿１－２３－２３　恵比寿スクエア３Ｆ",
+      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": "3130001053683"
+    },
+    {
       "edinet_code": "E32484",
       "sec_code": null,
       "ticker": null,
@@ -133783,6 +133825,20 @@
       "name": "田中　耕比古",
       "name_en": null,
       "name_kana": "タナカ　タガヒコ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": null,
+      "industry": "個人（組合発行者を除く）",
+      "corporate_number": null
+    },
+    {
+      "edinet_code": "E31789",
+      "sec_code": null,
+      "ticker": null,
+      "name": "田中　肇",
+      "name_en": null,
+      "name_kana": "タナカ　ハジメ",
       "listing": null,
       "has_consolidated": null,
       "fiscal_year_end": null,
@@ -152911,6 +152967,20 @@
       "has_consolidated": null,
       "fiscal_year_end": null,
       "location": "米国カリフォルニア州９４１１１、サンフランシスコ、ワン・マリタイム・プラザ、スイート２１００",
+      "industry": "外国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": null
+    },
+    {
+      "edinet_code": "E41706",
+      "sec_code": null,
+      "ticker": null,
+      "name": "Ｆｉｄｅｌｉｔｙ　Ｉｎｓｔｉｔｕｔｉｏｎａｌ　Ａｓｓｅｔ　Ｍａｎａｇｅｍｅｎｔ　Ｔｒｕｓｔ　Ｃｏｍｐａｎｙ",
+      "name_en": null,
+      "name_kana": "フィデリティ　インスティテューショナル　アセット　マネジメント　トラスト　カンパニー",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "アメリカ合衆国、０３３０１ニューハンプシャー州、コンコールド、キャピトル・ストリート９、ＣＴコーポレーション・システム",
       "industry": "外国法人・組合（有価証券報告書等の提出義務者以外）",
       "corporate_number": null
     },
