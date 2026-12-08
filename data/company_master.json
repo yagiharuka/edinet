@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-07T23:53:50.448685+00:00",
+    "generated_at": "2026-12-08T07:44:22.744535+00:00",
     "source": "EDINETコードリスト",
     "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip",
-    "companies": 11480
+    "companies": 11481
   },
   "companies": [
     {
@@ -15836,7 +15836,7 @@
       "listing": "上場",
       "has_consolidated": "有",
       "fiscal_year_end": "3月31日",
-      "location": "千代田区丸の内二丁目３番２号",
+      "location": "品川区北品川六丁目７番２９号",
       "industry": "化学",
       "corporate_number": "8010001013769"
     },
@@ -77139,6 +77139,20 @@
       "name": "保芦　育子",
       "name_en": null,
       "name_kana": "ホアシ　イクコ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": null,
+      "industry": "個人（組合発行者を除く）",
+      "corporate_number": null
+    },
+    {
+      "edinet_code": "E41267",
+      "sec_code": null,
+      "ticker": null,
+      "name": "信太　万希子",
+      "name_en": null,
+      "name_kana": "シダ　マキコ",
       "listing": null,
       "has_consolidated": null,
       "fiscal_year_end": null,
