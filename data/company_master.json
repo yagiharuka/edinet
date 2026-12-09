@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-08T21:58:45.450491+00:00",
+    "generated_at": "2026-12-09T06:46:57.380110+00:00",
     "source": "EDINETコードリスト",
     "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip",
-    "companies": 11482
+    "companies": 11479
   },
   "companies": [
     {
@@ -62769,20 +62769,6 @@
       "corporate_number": null
     },
     {
-      "edinet_code": "E37686",
-      "sec_code": null,
-      "ticker": null,
-      "name": "テキーラ　リミテッド（ＴＱＵＩＬＡ　ＬＩＭＩＴＥＤ）",
-      "name_en": null,
-      "name_kana": "テキーラ　リミテッド",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": "アイルランド　ゴールウェイ　ゴールウェイ県　ドミニク通り３５－３７　ラックストンコート２１（２１　ＲＵＸＴＯＮ　ＣＯＵＲＴ　３５－３７　ＤＯＭＩＮＩＣＫ　ＳＴＲＥＥＴ　ＣＯ．　ＧＡＬＷＡＹ　ＧＡＬＷＡＹ　ＩＲＥＬＡＮＤ）",
-      "industry": "外国法人・組合（有価証券報告書等の提出義務者以外）",
-      "corporate_number": null
-    },
-    {
       "edinet_code": "E40222",
       "sec_code": null,
       "ticker": null,
@@ -67625,20 +67611,6 @@
       "location": "福岡市博多区博多駅東２丁目１３番３４号",
       "industry": "卸売業",
       "corporate_number": "9290001017163"
-    },
-    {
-      "edinet_code": "E33878",
-      "sec_code": null,
-      "ticker": null,
-      "name": "ヤマエ第一食栄会　理事長　布施　孝之",
-      "name_en": null,
-      "name_kana": "ヤマエダイイチショクエイカイ　リジチョウ　フセ　タカユキ",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": null,
-      "industry": "個人（組合発行者を除く）",
-      "corporate_number": null
     },
     {
       "edinet_code": "E41612",
@@ -107933,6 +107905,20 @@
       "corporate_number": "7011001032594"
     },
     {
+      "edinet_code": "E42465",
+      "sec_code": null,
+      "ticker": null,
+      "name": "株式会社インフィニティ・ユナイテッド",
+      "name_en": "INFINITY UNITED Inc.",
+      "name_kana": "カブシキガイシャインフィニティユナイテッド",
+      "listing": "非上場",
+      "has_consolidated": "有",
+      "fiscal_year_end": "2月末日",
+      "location": "港区北青山三丁目５番１０号",
+      "industry": "繊維製品",
+      "corporate_number": null
+    },
+    {
       "edinet_code": "E33024",
       "sec_code": null,
       "ticker": null,
@@ -109389,20 +109375,6 @@
       "corporate_number": "6100001021517"
     },
     {
-      "edinet_code": "E34874",
-      "sec_code": null,
-      "ticker": null,
-      "name": "株式会社キョウデンエリアネット",
-      "name_en": null,
-      "name_kana": "カブシキガイシャキョウデンエリアネット",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": "品川区東五反田五丁目２番２１号",
-      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
-      "corporate_number": "1010401090522"
-    },
-    {
       "edinet_code": "E30640",
       "sec_code": null,
       "ticker": null,
@@ -110409,20 +110381,6 @@
       "location": "渋谷区神南一丁目２３番１４号",
       "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
       "corporate_number": "6210001000419"
-    },
-    {
-      "edinet_code": "E37331",
-      "sec_code": null,
-      "ticker": null,
-      "name": "株式会社サタケ",
-      "name_en": null,
-      "name_kana": "カブシキガイシャサタケ",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": "千代田区外神田４丁目７番２号",
-      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
-      "corporate_number": "3010001017304"
     },
     {
       "edinet_code": "E21381",
@@ -122491,20 +122449,6 @@
       "location": "千代田区神田和泉町一番地６番１６号　ヤマトビル４０５号室",
       "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
       "corporate_number": "3010001245227"
-    },
-    {
-      "edinet_code": "E42346",
-      "sec_code": null,
-      "ticker": null,
-      "name": "株式会社Ｂｅｒｒｙ",
-      "name_en": null,
-      "name_kana": "カブシキガイシャベリー",
-      "listing": "非上場",
-      "has_consolidated": "無",
-      "fiscal_year_end": "5月31日",
-      "location": "台東区元浅草３丁目７－１",
-      "industry": "その他製品",
-      "corporate_number": "9011001142136"
     },
     {
       "edinet_code": "E42325",
@@ -155836,7 +155780,7 @@
       "listing": null,
       "has_consolidated": null,
       "fiscal_year_end": null,
-      "location": "目黒区下目黒１丁目８番１号アルコタワー７階",
+      "location": "港区赤坂６丁目１３ー１３　エスト・グランディールＣＡＲＯ赤坂９０１",
       "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
       "corporate_number": "3010003026609"
     },
@@ -159325,6 +159269,20 @@
       "location": "中央区明石町８番１号",
       "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
       "corporate_number": "3010001087256"
+    },
+    {
+      "edinet_code": "E37686",
+      "sec_code": null,
+      "ticker": null,
+      "name": "ＴＱＵＩＬＡ　ＬＩＭＩＴＥＤ",
+      "name_en": null,
+      "name_kana": "テキーラ　リミテッド",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "アイルランド　ゴールウェイ　ゴールウェイ県　ドミニク通り３５－３７　ラックストンコート２１（２１　Ｒｕｘｔｏｎ　Ｃｏｕｒｔ，　３５－３７　Ｄｏｍｉｎｉｃｋ　Ｓｔｒｅｅｔ，　Ｃｏ．　Ｇａｌｗａｙ，　Ｇａｌｗａｙ，　Ｉｒｅｌａｎｄ）",
+      "industry": "外国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": null
     },
     {
       "edinet_code": "E37380",
