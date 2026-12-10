@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-09T06:46:57.380110+00:00",
+    "generated_at": "2026-12-10T00:58:57.337861+00:00",
     "source": "EDINETコードリスト",
     "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip",
-    "companies": 11479
+    "companies": 11477
   },
   "companies": [
     {
@@ -82243,6 +82243,20 @@
       "corporate_number": "6330003008002"
     },
     {
+      "edinet_code": "E22008",
+      "sec_code": null,
+      "ticker": null,
+      "name": "合同会社髙田インターナショナル",
+      "name_en": null,
+      "name_kana": "ゴウドウカイシャタカダインターナショナル",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "市川市国分一丁目１３番１３号",
+      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": "1040002035072"
+    },
+    {
       "edinet_code": "E36109",
       "sec_code": null,
       "ticker": null,
@@ -87689,20 +87703,6 @@
       "corporate_number": null
     },
     {
-      "edinet_code": "E06625",
-      "sec_code": null,
-      "ticker": null,
-      "name": "奈迫昭子",
-      "name_en": null,
-      "name_kana": "ナセコアキコ",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": null,
-      "industry": "個人（組合発行者を除く）",
-      "corporate_number": null
-    },
-    {
       "edinet_code": "E33650",
       "sec_code": null,
       "ticker": null,
@@ -90831,20 +90831,6 @@
       "name": "小菅　敏一",
       "name_en": null,
       "name_kana": "コスゲ　トシカズ",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": null,
-      "industry": "個人（組合発行者を除く）",
-      "corporate_number": null
-    },
-    {
-      "edinet_code": "E36340",
-      "sec_code": null,
-      "ticker": null,
-      "name": "小菅　茂",
-      "name_en": null,
-      "name_kana": "コスゲ　シゲル",
       "listing": null,
       "has_consolidated": null,
       "fiscal_year_end": null,
@@ -138957,20 +138943,6 @@
       "corporate_number": null
     },
     {
-      "edinet_code": "E26683",
-      "sec_code": null,
-      "ticker": null,
-      "name": "舛田　圭良",
-      "name_en": null,
-      "name_kana": "マスダ　ケイスケ",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": null,
-      "industry": "個人（組合発行者を除く）",
-      "corporate_number": null
-    },
-    {
       "edinet_code": "E32523",
       "sec_code": null,
       "ticker": null,
@@ -153671,20 +153643,6 @@
       "corporate_number": null
     },
     {
-      "edinet_code": "E22879",
-      "sec_code": null,
-      "ticker": null,
-      "name": "ＨＳＩグローバル株式会社",
-      "name_en": null,
-      "name_kana": "エイチエスアイグローバルカブシキガイシャ",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": "中央区日本橋蛎殻町一丁目５番６号",
-      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
-      "corporate_number": "6010401091210"
-    },
-    {
       "edinet_code": "E40295",
       "sec_code": null,
       "ticker": null,
@@ -156903,6 +156861,20 @@
       "location": "千代田区丸の内一丁目９番１号",
       "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
       "corporate_number": "3010001256034"
+    },
+    {
+      "edinet_code": "E42149",
+      "sec_code": null,
+      "ticker": null,
+      "name": "ＰＣＳ　ＷＩＲＥＬＥＳＳ　ＬＬＣ",
+      "name_en": null,
+      "name_kana": "ピーシーエス　ワイヤレス　エルエルシー",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "アメリカ合衆国　ニュージャージー州０７９３２　フローハム・パーク　ヴリーランド・ロード１１番地　ケイム・Ｔ・ナッシュ",
+      "industry": "外国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": null
     },
     {
       "edinet_code": "E34752",
