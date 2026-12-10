@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-10T00:58:57.337861+00:00",
+    "generated_at": "2026-12-10T10:26:20.953680+00:00",
     "source": "EDINETコードリスト",
     "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip",
-    "companies": 11477
+    "companies": 11482
   },
   "companies": [
     {
@@ -63315,6 +63315,20 @@
       "corporate_number": "8010601027383"
     },
     {
+      "edinet_code": "E42351",
+      "sec_code": null,
+      "ticker": null,
+      "name": "トヨタ・インベンション・パートナーズ株式会社",
+      "name_en": null,
+      "name_kana": "トヨタインベンションパートナーズカブシキガイシャ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "中央区日本橋室町３－２－１",
+      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": "2010001257479"
+    },
+    {
       "edinet_code": "E40762",
       "sec_code": null,
       "ticker": null,
@@ -73351,6 +73365,20 @@
       "location": "岡山市北区本町６番３６号",
       "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
       "corporate_number": "7260001006328"
+    },
+    {
+      "edinet_code": "E42385",
+      "sec_code": null,
+      "ticker": null,
+      "name": "丸石製薬株式会社",
+      "name_en": null,
+      "name_kana": "マルイシセイヤクカブシキガイシャ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "大阪市鶴見区今津中２丁目４番２号",
+      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": "8120001089922"
     },
     {
       "edinet_code": "E12081",
@@ -122443,7 +122471,7 @@
       "name": "株式会社Ｂｅｙｏｎｔ",
       "name_en": "Byont.Ltd",
       "name_kana": "カブシキガイシャビヨント",
-      "listing": "非上場",
+      "listing": "上場",
       "has_consolidated": "有",
       "fiscal_year_end": "11月30日",
       "location": "千代田区神田神保町２－４０－５",
@@ -126735,6 +126763,20 @@
       "corporate_number": null
     },
     {
+      "edinet_code": "E42487",
+      "sec_code": null,
+      "ticker": null,
+      "name": "桜井　博一",
+      "name_en": null,
+      "name_kana": "サクライ　ヒロカズ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": null,
+      "industry": "個人（組合発行者を除く）",
+      "corporate_number": null
+    },
+    {
       "edinet_code": "E33058",
       "sec_code": null,
       "ticker": null,
@@ -128365,6 +128407,20 @@
       "name": "橋場　剛",
       "name_en": null,
       "name_kana": "ハシバ　ゴウ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": null,
+      "industry": "個人（組合発行者を除く）",
+      "corporate_number": null
+    },
+    {
+      "edinet_code": "E42485",
+      "sec_code": null,
+      "ticker": null,
+      "name": "橋場　涼",
+      "name_en": null,
+      "name_kana": "ハシバ　リョウ",
       "listing": null,
       "has_consolidated": null,
       "fiscal_year_end": null,
@@ -139495,6 +139551,20 @@
       "name": "荒井　邦彦",
       "name_en": null,
       "name_kana": "アライ　クニヒコ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": null,
+      "industry": "個人（組合発行者を除く）",
+      "corporate_number": null
+    },
+    {
+      "edinet_code": "E42486",
+      "sec_code": null,
+      "ticker": null,
+      "name": "荒川　有理",
+      "name_en": null,
+      "name_kana": "アラカワ　ユウリ",
       "listing": null,
       "has_consolidated": null,
       "fiscal_year_end": null,
