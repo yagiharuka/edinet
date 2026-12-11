@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-11T03:39:20.027889+00:00",
+    "generated_at": "2026-12-11T11:35:02.483145+00:00",
     "source": "EDINETコードリスト",
     "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip",
-    "companies": 11480
+    "companies": 11481
   },
   "companies": [
     {
@@ -118627,6 +118627,20 @@
       "location": "水戸市南町２丁目５番５号",
       "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
       "corporate_number": "7050001004914"
+    },
+    {
+      "edinet_code": "E38208",
+      "sec_code": null,
+      "ticker": null,
+      "name": "株式会社平瀬商店",
+      "name_en": null,
+      "name_kana": "カブシキガイシャヒラセショウテン",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "渋谷区渋谷２－２１－１渋谷ヒカリエオフィス棟３３",
+      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": "9012301009124"
     },
     {
       "edinet_code": "E21278",
