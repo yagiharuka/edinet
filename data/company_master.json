@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-13T09:40:24.154264+00:00",
+    "generated_at": "2026-12-14T09:59:46.253964+00:00",
     "source": "EDINETコードリスト",
     "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip",
-    "companies": 11481
+    "companies": 11484
   },
   "companies": [
     {
@@ -26521,6 +26521,20 @@
       "location": "港区港南二丁目１６番５号",
       "industry": "銀行業",
       "corporate_number": "5010701022527"
+    },
+    {
+      "edinet_code": "E38963",
+      "sec_code": "58400",
+      "ticker": "5840",
+      "name": "株式会社日本総険",
+      "name_en": "Nippon Souken Co., Ltd.",
+      "name_kana": "ニホンソウケン",
+      "listing": "上場",
+      "has_consolidated": "有",
+      "fiscal_year_end": "11月30日",
+      "location": "高松市サンポート２番１号",
+      "industry": "保険業",
+      "corporate_number": "3470001003159"
     },
     {
       "edinet_code": "E25156",
@@ -55727,6 +55741,20 @@
       "corporate_number": null
     },
     {
+      "edinet_code": "E42554",
+      "sec_code": null,
+      "ticker": null,
+      "name": "インスパイア・エイパック・ホールディングス・ピー・ティー・イー・リミテッド",
+      "name_en": null,
+      "name_kana": "インスパイア　エイパック　ホールディングス　ピー　ティー　イー　リミテッド",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "シンガポール共和国０６８８７７、＃２０－０１、シティ・ハウス、ロビンソン・ロード３６",
+      "industry": "外国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": null
+    },
+    {
       "edinet_code": "E05748",
       "sec_code": null,
       "ticker": null,
@@ -56632,7 +56660,7 @@
       "listing": null,
       "has_consolidated": null,
       "fiscal_year_end": null,
-      "location": "香港、サイバーポートロード１００、サイバーポート１、７階、７１６－７１７（Ｕｎｉｔｓ　７１６－７１７，Ｌｅｖｅｌ７，Ｃｙｂｅｒｐｏｒｔ１，１００Ｃｙｂｅｒｐｏｒｔ　Ｒｏａｄ，Ｈｏｎｇ　Ｋｏｎｇ）",
+      "location": "香港、サイバーポート・ロード１００番地、サイバーポート３、コアＥ、４階、ユニット４０５－４１４、ルーム３２",
       "industry": "外国法人・組合（有価証券報告書等の提出義務者以外）",
       "corporate_number": null
     },
@@ -63464,7 +63492,7 @@
       "listing": null,
       "has_consolidated": null,
       "fiscal_year_end": null,
-      "location": "アムステルダム１０１１ＡＢ、デ　ルイターカーデ１２０",
+      "location": "アムステルダム１０１１ＡＢ、デ　ルイターカーデ１２０Ｈ",
       "industry": "外国法人・組合（有価証券報告書等の提出義務者以外）",
       "corporate_number": null
     },
@@ -116459,6 +116487,20 @@
       "corporate_number": "2180301019694"
     },
     {
+      "edinet_code": "E26695",
+      "sec_code": null,
+      "ticker": null,
+      "name": "株式会社三孝社",
+      "name_en": null,
+      "name_kana": "カブシキガイシャサンコウシャ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "大阪市北区茶屋町８番２１－３００１号",
+      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": "8010401099474"
+    },
+    {
       "edinet_code": "E30643",
       "sec_code": null,
       "ticker": null,
@@ -119117,20 +119159,6 @@
       "location": "千代田区大手町一丁目３番７号",
       "industry": "その他製品",
       "corporate_number": "3010001033086"
-    },
-    {
-      "edinet_code": "E38963",
-      "sec_code": null,
-      "ticker": null,
-      "name": "株式会社日本総険",
-      "name_en": "Nippon Souken Co., Ltd.",
-      "name_kana": "ニホンソウケン",
-      "listing": "非上場",
-      "has_consolidated": "有",
-      "fiscal_year_end": "11月30日",
-      "location": "高松市サンポート２番１号",
-      "industry": "保険業",
-      "corporate_number": "3470001003159"
     },
     {
       "edinet_code": "E30164",
@@ -135651,6 +135679,20 @@
       "location": "市川市真間三丁目８番５号",
       "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
       "corporate_number": "2040001016700"
+    },
+    {
+      "edinet_code": "E10589",
+      "sec_code": null,
+      "ticker": null,
+      "name": "石川　光久",
+      "name_en": null,
+      "name_kana": "イシカワ　ミツヒサ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": null,
+      "industry": "個人（組合発行者を除く）",
+      "corporate_number": null
     },
     {
       "edinet_code": "E31352",
@@ -153862,7 +153904,7 @@
       "listing": "非上場",
       "has_consolidated": "有",
       "fiscal_year_end": "12月31日",
-      "location": "京都市伏見区桃山町根来１２番地４",
+      "location": "京都市下京区水銀屋町６３７番地",
       "industry": "電気機器",
       "corporate_number": "4130001014899"
     },
