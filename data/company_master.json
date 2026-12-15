@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-14T09:59:46.253964+00:00",
+    "generated_at": "2026-12-15T07:48:10.995170+00:00",
     "source": "EDINETコードリスト",
     "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip",
-    "companies": 11484
+    "companies": 11482
   },
   "companies": [
     {
@@ -226,7 +226,7 @@
       "listing": "上場",
       "has_consolidated": "無",
       "fiscal_year_end": "11月30日",
-      "location": "名古屋市中村区則武一丁目１０番６号　ノリタケ第１ビル１０１",
+      "location": "名古屋市中村区名駅三丁目２８番１２号　大名古屋ビルヂング３０階",
       "industry": "小売業",
       "corporate_number": "6180001072619"
     },
@@ -2021,20 +2021,6 @@
       "location": "港区芝二丁目７番１７号",
       "industry": "建設業",
       "corporate_number": "7010401018815"
-    },
-    {
-      "edinet_code": "E25282",
-      "sec_code": "19090",
-      "ticker": "1909",
-      "name": "日本ドライケミカル株式会社",
-      "name_en": "Nippon Dry-Chemical CO.,LTD.",
-      "name_kana": "ニッポンドライケミカルカブシキガイシャ",
-      "listing": "上場",
-      "has_consolidated": "有",
-      "fiscal_year_end": "3月31日",
-      "location": "北区田端六丁目１番１号",
-      "industry": "機械",
-      "corporate_number": "2010701007860"
     },
     {
       "edinet_code": "E38905",
@@ -5448,7 +5434,7 @@
       "listing": "上場",
       "has_consolidated": "有",
       "fiscal_year_end": "9月30日",
-      "location": "豊島区南池袋１－１０－１３",
+      "location": "豊島区東池袋１－１５－１２",
       "industry": "建設業",
       "corporate_number": "4013301053182"
     },
@@ -16735,20 +16721,6 @@
       "location": "大阪市北区大深町５番５４号",
       "industry": "情報・通信業",
       "corporate_number": "2140001087145"
-    },
-    {
-      "edinet_code": "E36366",
-      "sec_code": "41780",
-      "ticker": "4178",
-      "name": "株式会社Ｃｏｎｃｅｒｔｏ　Ｔｅｃｈｎｏｌｏｇｉｅｓ",
-      "name_en": null,
-      "name_kana": "カブシキカイシャコンチェルトテクノロジーズ",
-      "listing": "非上場",
-      "has_consolidated": "有",
-      "fiscal_year_end": "12月31日",
-      "location": "渋谷区恵比寿四丁目２０番３号",
-      "industry": "情報・通信業",
-      "corporate_number": "5010601039720"
     },
     {
       "edinet_code": "E36398",
@@ -32753,6 +32725,20 @@
       "corporate_number": "9010001121488"
     },
     {
+      "edinet_code": "E42193",
+      "sec_code": "657A0",
+      "ticker": "657A",
+      "name": "ＨｉＪｏＪｏ　Ｐａｒｔｎｅｒｓ株式会社",
+      "name_en": "HiJoJo Partners Inc.",
+      "name_kana": "ヒジョージョーパートナーズカブシキガイシャ",
+      "listing": "上場",
+      "has_consolidated": "有",
+      "fiscal_year_end": "10月31日",
+      "location": "港区西新橋一丁目７番２号",
+      "industry": "証券、商品先物取引業",
+      "corporate_number": "4010401135084"
+    },
+    {
       "edinet_code": "E34018",
       "sec_code": "65800",
       "ticker": "6580",
@@ -34081,6 +34067,20 @@
       "location": "千代田区神田美土代町９番地１",
       "industry": "電気機器",
       "corporate_number": "1010001044837"
+    },
+    {
+      "edinet_code": "E42339",
+      "sec_code": "676A0",
+      "ticker": "676A",
+      "name": "スマートニュース株式会社",
+      "name_en": null,
+      "name_kana": "スマートニュースカブシキガイシャ",
+      "listing": "上場",
+      "has_consolidated": "有",
+      "fiscal_year_end": "12月31日",
+      "location": "渋谷区神宮前６丁目２５－１６　いちご神宮前ビル２階",
+      "industry": "サービス業",
+      "corporate_number": "7011001090345"
     },
     {
       "edinet_code": "E01793",
@@ -55139,6 +55139,20 @@
       "corporate_number": null
     },
     {
+      "edinet_code": "E00272",
+      "sec_code": null,
+      "ticker": null,
+      "name": "アルソシア道路株式会社",
+      "name_en": "ARSOCIA ROAD CO.,LTD.",
+      "name_kana": "アルソシアドウロカブシキガイシャ",
+      "listing": "非上場",
+      "has_consolidated": "有",
+      "fiscal_year_end": "3月31日",
+      "location": "新宿区西新宿６丁目２４番１号",
+      "industry": "建設業",
+      "corporate_number": "1011101036179"
+    },
+    {
       "edinet_code": "E42268",
       "sec_code": null,
       "ticker": null,
@@ -61563,20 +61577,6 @@
       "location": "渋谷区道玄坂一丁目１５番３号",
       "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
       "corporate_number": "4011001066942"
-    },
-    {
-      "edinet_code": "E42339",
-      "sec_code": null,
-      "ticker": null,
-      "name": "スマートニュース株式会社",
-      "name_en": null,
-      "name_kana": "スマートニュースカブシキガイシャ",
-      "listing": "非上場",
-      "has_consolidated": "有",
-      "fiscal_year_end": "12月31日",
-      "location": "渋谷区神宮前６丁目２５－１６　いちご神宮前ビル２階",
-      "industry": "サービス業",
-      "corporate_number": "7011001090345"
     },
     {
       "edinet_code": "E05884",
@@ -69571,20 +69571,6 @@
       "location": "港区虎ノ門一丁目１７番１号",
       "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
       "corporate_number": "4010401049128"
-    },
-    {
-      "edinet_code": "E00272",
-      "sec_code": null,
-      "ticker": null,
-      "name": "三井住建道路株式会社",
-      "name_en": "SUMIKEN MITSUI ROAD CO.,LTD.",
-      "name_kana": "ミツイスミケンドウロカブシキガイシャ",
-      "listing": "非上場",
-      "has_consolidated": "有",
-      "fiscal_year_end": "3月31日",
-      "location": "新宿区西新宿６丁目２４番１号",
-      "industry": "建設業",
-      "corporate_number": "1011101036179"
     },
     {
       "edinet_code": "E05076",
@@ -97713,6 +97699,20 @@
       "corporate_number": "3010401099553"
     },
     {
+      "edinet_code": "E25282",
+      "sec_code": null,
+      "ticker": null,
+      "name": "日本ドライケミカル株式会社",
+      "name_en": "Nippon Dry-Chemical CO.,LTD.",
+      "name_kana": "ニッポンドライケミカルカブシキガイシャ",
+      "listing": "非上場",
+      "has_consolidated": "有",
+      "fiscal_year_end": "3月31日",
+      "location": "北区田端六丁目１番１号",
+      "industry": "機械",
+      "corporate_number": "2010701007860"
+    },
+    {
       "edinet_code": "E05121",
       "sec_code": null,
       "ticker": null,
@@ -106953,20 +106953,6 @@
       "corporate_number": "1011101055823"
     },
     {
-      "edinet_code": "E03659",
-      "sec_code": null,
-      "ticker": null,
-      "name": "株式会社もみじ銀行",
-      "name_en": null,
-      "name_kana": "カブシキガイシャモミジギンコウ",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": "広島市中区胡町１番２４号",
-      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
-      "corporate_number": "3240001012810"
-    },
-    {
       "edinet_code": "E20647",
       "sec_code": null,
       "ticker": null,
@@ -112161,20 +112147,6 @@
       "corporate_number": "1180002045784"
     },
     {
-      "edinet_code": "E05279",
-      "sec_code": null,
-      "ticker": null,
-      "name": "株式会社ティー・ワイ・オー",
-      "name_en": "TYO  Inc.",
-      "name_kana": "カブシキガイシャティーワイオー",
-      "listing": "非上場",
-      "has_consolidated": "有",
-      "fiscal_year_end": "7月31日",
-      "location": "品川区上大崎２丁目２１番７号",
-      "industry": "情報・通信業",
-      "corporate_number": "1010701006244"
-    },
-    {
       "edinet_code": "E33012",
       "sec_code": null,
       "ticker": null,
@@ -113099,6 +113071,20 @@
       "corporate_number": "8010001212461"
     },
     {
+      "edinet_code": "E05179",
+      "sec_code": null,
+      "ticker": null,
+      "name": "株式会社ネクスレイ",
+      "name_en": "Nexray Co., Ltd.",
+      "name_kana": "カブシキガイシャネクスレイ",
+      "listing": "非上場",
+      "has_consolidated": "有",
+      "fiscal_year_end": "9月30日",
+      "location": "千代田区霞が関三丁目２番１号",
+      "industry": "不動産業",
+      "corporate_number": "5010001114702"
+    },
+    {
       "edinet_code": "E38539",
       "sec_code": null,
       "ticker": null,
@@ -113698,7 +113684,7 @@
       "fiscal_year_end": null,
       "location": "新潟市南区北田中７８０番地６",
       "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
-      "corporate_number": null
+      "corporate_number": "9110002010291"
     },
     {
       "edinet_code": "E00512",
@@ -115712,7 +115698,7 @@
       "listing": "非上場",
       "has_consolidated": "無",
       "fiscal_year_end": "8月31日",
-      "location": "つくば市小野崎２６０－１",
+      "location": "台東区元浅草２丁目６－６",
       "industry": "小売業",
       "corporate_number": "9050001016214"
     },
@@ -116219,20 +116205,6 @@
       "location": "大野城市御笠川６－２－２０",
       "industry": "電気・ガス業",
       "corporate_number": "9290001041304"
-    },
-    {
-      "edinet_code": "E05179",
-      "sec_code": null,
-      "ticker": null,
-      "name": "株式会社レーサム",
-      "name_en": "Raysum Co., Ltd.",
-      "name_kana": "カブシキガイシャレーサム",
-      "listing": "非上場",
-      "has_consolidated": "有",
-      "fiscal_year_end": "9月30日",
-      "location": "千代田区霞が関三丁目２番１号",
-      "industry": "不動産業",
-      "corporate_number": "5010001114702"
     },
     {
       "edinet_code": "E35302",
@@ -119474,11 +119446,11 @@
       "ticker": null,
       "name": "株式会社村松屋商店",
       "name_en": null,
-      "name_kana": "カブシキガイシャムラマツヤショウテン",
+      "name_kana": "カブシキカイシャムラマツヤショウテン",
       "listing": null,
       "has_consolidated": null,
       "fiscal_year_end": null,
-      "location": "大田区南六郷二丁目５番４号",
+      "location": "港区北青山３丁目６番７号　青山パラシオタワー１１階",
       "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
       "corporate_number": "7010801027077"
     },
@@ -122785,6 +122757,20 @@
       "location": "東京都中央区日本橋三丁目２番１４号",
       "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
       "corporate_number": "9010001258966"
+    },
+    {
+      "edinet_code": "E36366",
+      "sec_code": null,
+      "ticker": null,
+      "name": "株式会社Ｃｏｎｃｅｒｔｏ　Ｔｅｃｈｎｏｌｏｇｉｅｓ",
+      "name_en": null,
+      "name_kana": "カブシキカイシャコンチェルトテクノロジーズ",
+      "listing": "非上場",
+      "has_consolidated": "有",
+      "fiscal_year_end": "12月31日",
+      "location": "渋谷区恵比寿四丁目２０番３号",
+      "industry": "情報・通信業",
+      "corporate_number": "5010601039720"
     },
     {
       "edinet_code": "E05673",
@@ -153795,20 +153781,6 @@
       "location": "アメリカ合衆国、デラウェア州、ニューカッスルカウンティ、ウィルミントン、１２０９オレンジストリート１９８０１",
       "industry": "外国法人・組合（有価証券報告書等の提出義務者以外）",
       "corporate_number": null
-    },
-    {
-      "edinet_code": "E42193",
-      "sec_code": null,
-      "ticker": null,
-      "name": "ＨｉＪｏＪｏ　Ｐａｒｔｎｅｒｓ株式会社",
-      "name_en": "HiJoJo Partners Inc.",
-      "name_kana": "ヒジョージョーパートナーズカブシキガイシャ",
-      "listing": "非上場",
-      "has_consolidated": "有",
-      "fiscal_year_end": "10月31日",
-      "location": "港区西新橋一丁目７番２号",
-      "industry": "証券、商品先物取引業",
-      "corporate_number": "4010401135084"
     },
     {
       "edinet_code": "E38359",
