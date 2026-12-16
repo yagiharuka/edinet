@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-16T04:47:47.497289+00:00",
+    "generated_at": "2026-12-16T09:51:30.542674+00:00",
     "source": "EDINETコードリスト",
     "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip",
-    "companies": 11482
+    "companies": 11487
   },
   "companies": [
     {
@@ -57561,6 +57561,20 @@
       "corporate_number": null
     },
     {
+      "edinet_code": "E42534",
+      "sec_code": null,
+      "ticker": null,
+      "name": "オリエンタルホールディングス株式会社",
+      "name_en": "Oriental Holdings Inc.",
+      "name_kana": "オリエンタルホールディングスカブシキガイシャ",
+      "listing": "非上場",
+      "has_consolidated": "有",
+      "fiscal_year_end": "3月31日",
+      "location": "白山市宮永市町４８５番地",
+      "industry": "サービス業",
+      "corporate_number": null
+    },
+    {
       "edinet_code": "E00449",
       "sec_code": null,
       "ticker": null,
@@ -100849,6 +100863,20 @@
       "corporate_number": "9010002044911"
     },
     {
+      "edinet_code": "E42515",
+      "sec_code": null,
+      "ticker": null,
+      "name": "有限会社戸田商店",
+      "name_en": null,
+      "name_kana": "ユウゲンガイシャトダショウテン",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "港区芝浦三丁目１４番６号",
+      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": "5010402027370"
+    },
+    {
       "edinet_code": "E25006",
       "sec_code": null,
       "ticker": null,
@@ -112324,7 +112352,7 @@
       "listing": "非上場",
       "has_consolidated": "有",
       "fiscal_year_end": "3月31日",
-      "location": "千代田区九段北一丁目１３番５号ヒューリック九段ビル４階",
+      "location": "千代田区神田神保町１丁目１番１",
       "industry": "卸売業",
       "corporate_number": "5010001023688"
     },
@@ -122003,6 +122031,20 @@
       "corporate_number": "8010401191066"
     },
     {
+      "edinet_code": "E42500",
+      "sec_code": null,
+      "ticker": null,
+      "name": "株式会社ＡＰ９７",
+      "name_en": null,
+      "name_kana": "カブシキガイシャエーピーナインティセブン",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "港区虎ノ門二丁目６番１号虎ノ門ヒルズステーションタワー１７階",
+      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": "6010401203392"
+    },
+    {
       "edinet_code": "E34774",
       "sec_code": null,
       "ticker": null,
@@ -129717,6 +129759,20 @@
       "corporate_number": null
     },
     {
+      "edinet_code": "E42490",
+      "sec_code": null,
+      "ticker": null,
+      "name": "江藤　大宗",
+      "name_en": null,
+      "name_kana": "エトウ　ヒロムネ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": null,
+      "industry": "個人（組合発行者を除く）",
+      "corporate_number": null
+    },
+    {
       "edinet_code": "E30293",
       "sec_code": null,
       "ticker": null,
@@ -132416,6 +132472,20 @@
       "fiscal_year_end": null,
       "location": null,
       "industry": "個人（非居住者）（組合発行者を除く）",
+      "corporate_number": null
+    },
+    {
+      "edinet_code": "E42489",
+      "sec_code": null,
+      "ticker": null,
+      "name": "濵渦　伸次",
+      "name_en": null,
+      "name_kana": "ハマウズ　シンジ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": null,
+      "industry": "個人（組合発行者を除く）",
       "corporate_number": null
     },
     {
