@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-17T02:29:24.239410+00:00",
+    "generated_at": "2026-12-17T16:44:21.474567+00:00",
     "source": "EDINETコードリスト",
     "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip",
-    "companies": 11484
+    "companies": 11485
   },
   "companies": [
     {
@@ -153009,6 +153009,20 @@
       "has_consolidated": null,
       "fiscal_year_end": null,
       "location": "香港チャイワン、サン・イップ・ストリート８、エイト・コマーシャルタワー・フラット１２０８－９号",
+      "industry": "外国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": null
+    },
+    {
+      "edinet_code": "E42545",
+      "sec_code": null,
+      "ticker": null,
+      "name": "Ｆｉｒｓｔ　Ｐａｃｉｆｉｃ　Ａｄｖｉｓｏｒｓ，　ＬＰ",
+      "name_en": null,
+      "name_kana": "ファースト　パシフィック　アドバイザーズ　エル　ピー",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "２５１　Ｌｉｔｔｌｅ　Ｆａｌｌｓ　Ｄｒｉｖｅ，　Ｗｉｌｍｉｎｇｔｏｎ，　Ｎｅｗ　Ｃａｓｔｌｅ　Ｃｏｕｎｔｙ，　Ｄｅｌａｗａｒｅ　１９８０８，　ＵＳＡ",
       "industry": "外国法人・組合（有価証券報告書等の提出義務者以外）",
       "corporate_number": null
     },
