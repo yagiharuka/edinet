@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-16T19:58:44.505132+00:00",
+    "generated_at": "2026-12-17T02:29:24.239410+00:00",
     "source": "EDINETコードリスト",
     "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip",
-    "companies": 11487
+    "companies": 11484
   },
   "companies": [
     {
@@ -70385,20 +70385,6 @@
       "corporate_number": "6010001146760"
     },
     {
-      "edinet_code": "E30391",
-      "sec_code": null,
-      "ticker": null,
-      "name": "三菱パワー株式会社",
-      "name_en": null,
-      "name_kana": "ミツビシパワーカブシキガイシャ",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": "横浜市西区みなとみらい三丁目３番１号",
-      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
-      "corporate_number": "6020001101277"
-    },
-    {
       "edinet_code": "E30507",
       "sec_code": null,
       "ticker": null,
@@ -112007,20 +111993,6 @@
       "corporate_number": "2040001008697"
     },
     {
-      "edinet_code": "E02799",
-      "sec_code": null,
-      "ticker": null,
-      "name": "株式会社ダルトン",
-      "name_en": "DALTON corporation",
-      "name_kana": "カブシキガイシャダルトン",
-      "listing": "非上場",
-      "has_consolidated": "有",
-      "fiscal_year_end": "9月30日",
-      "location": "中央区築地五丁目６番１０号",
-      "industry": "卸売業",
-      "corporate_number": "8011101012660"
-    },
-    {
       "edinet_code": "E38657",
       "sec_code": null,
       "ticker": null,
@@ -112425,20 +112397,6 @@
       "location": "大阪市浪速区湊１丁目２番３号マルイト難波ビル１３階",
       "industry": "繊維製品",
       "corporate_number": "6120001024419"
-    },
-    {
-      "edinet_code": "E33283",
-      "sec_code": null,
-      "ticker": null,
-      "name": "株式会社デジタルフォルン",
-      "name_en": null,
-      "name_kana": "カブシキカイシャデジタルフォルン",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": "横浜市西区みなとみらい２－３－５",
-      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
-      "corporate_number": "9020001117832"
     },
     {
       "edinet_code": "E05374",
@@ -156144,7 +156102,7 @@
       "listing": null,
       "has_consolidated": null,
       "fiscal_year_end": null,
-      "location": "港区北青山２－５－１",
+      "location": "港区赤坂２－１７－２２",
       "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
       "corporate_number": "3010401176393"
     },
