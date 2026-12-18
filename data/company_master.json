@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-18T01:29:56.343875+00:00",
+    "generated_at": "2026-12-18T16:23:47.544349+00:00",
     "source": "EDINETコードリスト",
     "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip",
-    "companies": 11481
+    "companies": 11488
   },
   "companies": [
     {
@@ -19241,20 +19241,6 @@
       "location": "福井市文京４丁目２３番１号",
       "industry": "化学",
       "corporate_number": "1210001002667"
-    },
-    {
-      "edinet_code": "E01057",
-      "sec_code": "44640",
-      "ticker": "4464",
-      "name": "株式会社ソフト９９コーポレーション",
-      "name_en": "SOFT99corporation",
-      "name_kana": "カブシキガイシャソフトキュウキュウコーポレーション",
-      "listing": "上場",
-      "has_consolidated": "有",
-      "fiscal_year_end": "3月31日",
-      "location": "大阪市中央区谷町二丁目６番５号",
-      "industry": "化学",
-      "corporate_number": "8120001083009"
     },
     {
       "edinet_code": "E00890",
@@ -60907,6 +60893,20 @@
       "corporate_number": "9011001053119"
     },
     {
+      "edinet_code": "E42514",
+      "sec_code": null,
+      "ticker": null,
+      "name": "ジャパンデジタルアセット株式会社",
+      "name_en": null,
+      "name_kana": "ジャパンデジタルアセットカブシキガイシャ",
+      "listing": "非上場",
+      "has_consolidated": "有",
+      "fiscal_year_end": "12月末日",
+      "location": "中央区湊一丁目１２番１０号　Ｒ．ｃｏｒｅ　ＨＡＣＨＯＢＯＲＩ　５Ｆ",
+      "industry": "その他金融業",
+      "corporate_number": "7011001175336"
+    },
+    {
       "edinet_code": "E00421",
       "sec_code": null,
       "ticker": null,
@@ -74977,6 +74977,20 @@
       "corporate_number": null
     },
     {
+      "edinet_code": "E42509",
+      "sec_code": null,
+      "ticker": null,
+      "name": "伊澤　智也",
+      "name_en": null,
+      "name_kana": "イザワ　トモヤ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": null,
+      "industry": "個人（組合発行者を除く）",
+      "corporate_number": null
+    },
+    {
       "edinet_code": "E40773",
       "sec_code": null,
       "ticker": null,
@@ -85169,6 +85183,20 @@
       "corporate_number": null
     },
     {
+      "edinet_code": "E11586",
+      "sec_code": null,
+      "ticker": null,
+      "name": "塚本武",
+      "name_en": null,
+      "name_kana": "ツカモトタケシ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": null,
+      "industry": "個人（組合発行者を除く）",
+      "corporate_number": null
+    },
+    {
       "edinet_code": "E09713",
       "sec_code": null,
       "ticker": null,
@@ -90859,6 +90887,20 @@
       "name": "小田原　洋一",
       "name_en": null,
       "name_kana": "オダワラ　ヨウイチ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": null,
+      "industry": "個人（組合発行者を除く）",
+      "corporate_number": null
+    },
+    {
+      "edinet_code": "E42512",
+      "sec_code": null,
+      "ticker": null,
+      "name": "小縣　信也",
+      "name_en": null,
+      "name_kana": "オガタ　シンヤ",
       "listing": null,
       "has_consolidated": null,
       "fiscal_year_end": null,
@@ -97089,6 +97131,20 @@
       "name": "新沼　吾史",
       "name_en": null,
       "name_kana": "ニイヌマ　サトシ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": null,
+      "industry": "個人（組合発行者を除く）",
+      "corporate_number": null
+    },
+    {
+      "edinet_code": "E42476",
+      "sec_code": null,
+      "ticker": null,
+      "name": "新海秀治",
+      "name_en": null,
+      "name_kana": "シンカイヒデハル",
       "listing": null,
       "has_consolidated": null,
       "fiscal_year_end": null,
@@ -106547,6 +106603,20 @@
       "corporate_number": "5011101056883"
     },
     {
+      "edinet_code": "E03651",
+      "sec_code": null,
+      "ticker": null,
+      "name": "株式会社あいち銀行",
+      "name_en": "The Aichi Bank, Ltd.",
+      "name_kana": "カブシキガイシャアイチギンコウ",
+      "listing": "非上場",
+      "has_consolidated": "有",
+      "fiscal_year_end": "3月31日",
+      "location": "名古屋市中区栄三丁目１４番１２号",
+      "industry": "銀行業",
+      "corporate_number": "8180001036373"
+    },
+    {
       "edinet_code": "E40558",
       "sec_code": null,
       "ticker": null,
@@ -111641,6 +111711,20 @@
       "location": "千代田区六番町４番地５",
       "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
       "corporate_number": "5010001082437"
+    },
+    {
+      "edinet_code": "E01057",
+      "sec_code": null,
+      "ticker": null,
+      "name": "株式会社ソフト９９コーポレーション",
+      "name_en": "SOFT99corporation",
+      "name_kana": "カブシキガイシャソフトキュウキュウコーポレーション",
+      "listing": "非上場",
+      "has_consolidated": "有",
+      "fiscal_year_end": "3月31日",
+      "location": "大阪市中央区谷町二丁目６番５号",
+      "industry": "化学",
+      "corporate_number": "8120001083009"
     },
     {
       "edinet_code": "E04280",
@@ -118713,6 +118797,20 @@
       "corporate_number": "8010801020312"
     },
     {
+      "edinet_code": "E33609",
+      "sec_code": null,
+      "ticker": null,
+      "name": "株式会社悠晴",
+      "name_en": null,
+      "name_kana": "カブシキガイシャユハ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "立川市錦町二丁目３番２８号",
+      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": "5011001068847"
+    },
+    {
       "edinet_code": "E42275",
       "sec_code": null,
       "ticker": null,
@@ -118725,20 +118823,6 @@
       "location": "宝塚市寿楽荘１－３３",
       "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
       "corporate_number": "5140001141758"
-    },
-    {
-      "edinet_code": "E03651",
-      "sec_code": null,
-      "ticker": null,
-      "name": "株式会社愛知銀行",
-      "name_en": "The Aichi Bank, Ltd.",
-      "name_kana": "カブシキガイシャアイチギンコウ",
-      "listing": "非上場",
-      "has_consolidated": "有",
-      "fiscal_year_end": "3月31日",
-      "location": "名古屋市中区栄三丁目１４番１２号",
-      "industry": "銀行業",
-      "corporate_number": "8180001036373"
     },
     {
       "edinet_code": "E36283",
@@ -134021,6 +134105,20 @@
       "name": "田原　弘貴",
       "name_en": null,
       "name_kana": "タハラ　ヒロキ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": null,
+      "industry": "個人（組合発行者を除く）",
+      "corporate_number": null
+    },
+    {
+      "edinet_code": "E42510",
+      "sec_code": null,
+      "ticker": null,
+      "name": "田原　眞一",
+      "name_en": null,
+      "name_kana": "タハラ　シンイチ",
       "listing": null,
       "has_consolidated": null,
       "fiscal_year_end": null,
