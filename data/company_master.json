@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-21T01:17:38.891816+00:00",
+    "generated_at": "2026-12-21T19:52:17.960782+00:00",
     "source": "EDINETコードリスト",
     "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip",
-    "companies": 11488
+    "companies": 11492
   },
   "companies": [
     {
@@ -34377,6 +34377,20 @@
       "corporate_number": "3140001005675"
     },
     {
+      "edinet_code": "E42354",
+      "sec_code": "680A0",
+      "ticker": "680A",
+      "name": "パイフォトニクス株式会社",
+      "name_en": "Pi PHOTONICS, INC.",
+      "name_kana": "パイフォトニクスカブシキガイシャ",
+      "listing": "上場",
+      "has_consolidated": "無",
+      "fiscal_year_end": "9月30日",
+      "location": "浜松市中央区天王町６７３番地",
+      "industry": "電気機器",
+      "corporate_number": "6080401011384"
+    },
+    {
       "edinet_code": "E01947",
       "sec_code": "68100",
       "ticker": "6810",
@@ -34935,6 +34949,20 @@
       "location": "大和市中央林間三丁目２番１０号",
       "industry": "電気機器",
       "corporate_number": "9021001027278"
+    },
+    {
+      "edinet_code": "E42314",
+      "sec_code": "687A0",
+      "ticker": "687A",
+      "name": "株式会社コスモルート",
+      "name_en": "COSMOROOT Co., Ltd.",
+      "name_kana": "カブシキガイシャコスモルート",
+      "listing": "上場",
+      "has_consolidated": "無",
+      "fiscal_year_end": "12月31日",
+      "location": "名古屋市熱田区金山町一丁目７番５号",
+      "industry": "情報・通信業",
+      "corporate_number": "5180001021832"
     },
     {
       "edinet_code": "E01821",
@@ -64743,20 +64771,6 @@
       "corporate_number": "1020001086473"
     },
     {
-      "edinet_code": "E42354",
-      "sec_code": null,
-      "ticker": null,
-      "name": "パイフォトニクス株式会社",
-      "name_en": "Pi PHOTONICS, INC.",
-      "name_kana": "パイフォトニクスカブシキガイシャ",
-      "listing": "非上場",
-      "has_consolidated": "無",
-      "fiscal_year_end": "9月30日",
-      "location": "浜松市中央区天王町６７３番地",
-      "industry": "電気機器",
-      "corporate_number": "6080401011384"
-    },
-    {
       "edinet_code": "E31585",
       "sec_code": null,
       "ticker": null,
@@ -82367,6 +82381,20 @@
       "location": "千代田区一番町２２－３アデックス一番町ビル４０２",
       "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
       "corporate_number": "8010003047063"
+    },
+    {
+      "edinet_code": "E38633",
+      "sec_code": null,
+      "ticker": null,
+      "name": "合同会社ＡＭＧ",
+      "name_en": null,
+      "name_kana": "ゴウドウガイシャエイエムジー",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "京都市右京区嵯峨大覚寺門前六道町２８番地４",
+      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": "8130001073173"
     },
     {
       "edinet_code": "E39910",
@@ -110173,20 +110201,6 @@
       "corporate_number": "5011801031475"
     },
     {
-      "edinet_code": "E42314",
-      "sec_code": null,
-      "ticker": null,
-      "name": "株式会社コスモルート",
-      "name_en": "COSMOROOT Co., Ltd.",
-      "name_kana": "カブシキガイシャコスモルート",
-      "listing": "非上場",
-      "has_consolidated": "無",
-      "fiscal_year_end": "12月31日",
-      "location": "名古屋市熱田区金山町一丁目７番５号",
-      "industry": "情報・通信業",
-      "corporate_number": "5180001021832"
-    },
-    {
       "edinet_code": "E41726",
       "sec_code": null,
       "ticker": null,
@@ -113909,6 +113923,20 @@
       "location": "品川区西五反田８丁目１－１３",
       "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
       "corporate_number": "2010001230353"
+    },
+    {
+      "edinet_code": "E42516",
+      "sec_code": null,
+      "ticker": null,
+      "name": "株式会社フォウス",
+      "name_en": null,
+      "name_kana": "カブシキカイシャフォウス",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "浜松市中央区旭町　６－１　一条タワー　２９０２",
+      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": "7080401006391"
     },
     {
       "edinet_code": "E21219",
@@ -121947,20 +121975,6 @@
       "corporate_number": "8130001007809"
     },
     {
-      "edinet_code": "E38633",
-      "sec_code": null,
-      "ticker": null,
-      "name": "株式会社ＡＭＧ",
-      "name_en": null,
-      "name_kana": "カブシキガイシャエイエムジー",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": "京都市右京区嵯峨大覚寺門前六道町２８番地４",
-      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
-      "corporate_number": "8130001073173"
-    },
-    {
       "edinet_code": "E35622",
       "sec_code": null,
       "ticker": null,
@@ -124705,6 +124719,34 @@
       "corporate_number": "5010601064413"
     },
     {
+      "edinet_code": "E42538",
+      "sec_code": null,
+      "ticker": null,
+      "name": "株式会社ＮＳＳＫ‐ＥＰＳＩＬＯＮ２",
+      "name_en": null,
+      "name_kana": "カブシキガイシャエヌエスエスケーイプシロンツー",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "港区愛宕二丁目５番１号愛宕グリーンヒルズＭＯＲＩタワー",
+      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": "6010401201768"
+    },
+    {
+      "edinet_code": "E42539",
+      "sec_code": null,
+      "ticker": null,
+      "name": "株式会社ＮＳＳＫ‐ＥＰＳＩＬＯＮ３",
+      "name_en": null,
+      "name_kana": "カブシキガイシャエヌエスエスケーイプシロンスリー",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "港区愛宕二丁目５番１号愛宕グリーンヒルズＭＯＲＩタワー",
+      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": "5010401201769"
+    },
+    {
       "edinet_code": "E42307",
       "sec_code": null,
       "ticker": null,
@@ -126047,6 +126089,20 @@
       "location": "豊島区南池袋二丁目９番９号",
       "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
       "corporate_number": "2013301045082"
+    },
+    {
+      "edinet_code": "E41499",
+      "sec_code": null,
+      "ticker": null,
+      "name": "株式会社ＵＨ６",
+      "name_en": null,
+      "name_kana": "カブシキガイシャユーエイチシックス",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "豊島区西池袋一丁目４番１０号",
+      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": "3011101076108"
     },
     {
       "edinet_code": "E05484",
