@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-22T03:20:43.832217+00:00",
+    "generated_at": "2026-12-22T17:36:58.312842+00:00",
     "source": "EDINETコードリスト",
     "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip",
-    "companies": 11488
+    "companies": 11493
   },
   "companies": [
     {
@@ -12857,20 +12857,6 @@
       "location": "新宿区西新宿三丁目２０番２号",
       "industry": "情報・通信業",
       "corporate_number": "5010001153857"
-    },
-    {
-      "edinet_code": "E27655",
-      "sec_code": "36760",
-      "ticker": "3676",
-      "name": "株式会社デジタルハーツホールディングス",
-      "name_en": "DIGITAL HEARTS HOLDINGS Co., Ltd.",
-      "name_kana": "カブシキガイシャデジタルハーツホールディングス",
-      "listing": "上場",
-      "has_consolidated": "有",
-      "fiscal_year_end": "3月31日",
-      "location": "新宿区西新宿三丁目２０番２号",
-      "industry": "サービス業",
-      "corporate_number": "1010401108134"
     },
     {
       "edinet_code": "E30002",
@@ -94087,6 +94073,20 @@
       "corporate_number": "5310001009649"
     },
     {
+      "edinet_code": "E42475",
+      "sec_code": null,
+      "ticker": null,
+      "name": "島本　鉄弥",
+      "name_en": null,
+      "name_kana": "シマモト　テツヤ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": null,
+      "industry": "個人（組合発行者を除く）",
+      "corporate_number": null
+    },
+    {
       "edinet_code": "E39423",
       "sec_code": null,
       "ticker": null,
@@ -112371,6 +112371,20 @@
       "corporate_number": "6120001024419"
     },
     {
+      "edinet_code": "E27655",
+      "sec_code": null,
+      "ticker": null,
+      "name": "株式会社デジタルハーツホールディングス",
+      "name_en": "DIGITAL HEARTS HOLDINGS Co., Ltd.",
+      "name_kana": "カブシキガイシャデジタルハーツホールディングス",
+      "listing": "非上場",
+      "has_consolidated": "有",
+      "fiscal_year_end": "3月31日",
+      "location": "新宿区西新宿三丁目２０番２号",
+      "industry": "サービス業",
+      "corporate_number": "1010401108134"
+    },
+    {
       "edinet_code": "E05374",
       "sec_code": null,
       "ticker": null,
@@ -119005,6 +119019,20 @@
       "location": "横浜市戸塚区平戸町１０８７番地１",
       "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
       "corporate_number": "5020001039824"
+    },
+    {
+      "edinet_code": "E31839",
+      "sec_code": null,
+      "ticker": null,
+      "name": "株式会社日本テクノロジーベンチャーパートナーズ",
+      "name_en": null,
+      "name_kana": "カブシキカイシャニッポンテクノロジーベンチャーパートナーズ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "世田谷区等々力四丁目１番１号",
+      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": "1010901026166"
     },
     {
       "edinet_code": "E01985",
@@ -154707,6 +154735,20 @@
       "corporate_number": "3010001251423"
     },
     {
+      "edinet_code": "E42529",
+      "sec_code": null,
+      "ticker": null,
+      "name": "Ｊａｐａｎ　Ｏｐｐｏｒｔｕｎｉｔｉｅｓ　ＩＩ　（Ｈｏｎｇ　Ｋｏｎｇ）　Ｌｉｍｉｔｅｄ",
+      "name_en": null,
+      "name_kana": "ジャパンオポチュニティーズツーホンコンリミテッド",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "香港、セントラル、クイーンズ・ロード・セントラル３１番地、ＬＨＴタワー２５階",
+      "industry": "外国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": null
+    },
+    {
       "edinet_code": "E38540",
       "sec_code": null,
       "ticker": null,
@@ -156875,6 +156917,34 @@
       "location": "江東区豊洲五丁目６番５２号",
       "industry": "建設業",
       "corporate_number": "3120001030147"
+    },
+    {
+      "edinet_code": "E42528",
+      "sec_code": null,
+      "ticker": null,
+      "name": "Ｏａｓｉｓ　Ａｃｔｉｖｅ　Ｖａｌｕｅ　Ｏｎｅ　（Ｈｏｎｇ　Ｋｏｎｇ）Ｌｉｍｉｔｅｄ",
+      "name_en": null,
+      "name_kana": "オアシスアクティブバリューワンホンコンリミテッド",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "香港、セントラル、クイーンズ・ロード・セントラル３１番地、ＬＨＴタワー２５階",
+      "industry": "外国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": null
+    },
+    {
+      "edinet_code": "E42527",
+      "sec_code": null,
+      "ticker": null,
+      "name": "Ｏａｓｉｓ　Ａｃｔｉｖｅ　Ｖａｌｕｅ　Ｔｗｏ　（Ｈｏｎｇ　Ｋｏｎｇ）Ｌｉｍｉｔｅｄ",
+      "name_en": null,
+      "name_kana": "オアシスアクティブバリューツーホンコンリミテッド",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "香港、セントラル、クイーンズ・ロード・セントラル３１番地、ＬＨＴタワー２５階",
+      "industry": "外国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": null
     },
     {
       "edinet_code": "E31883",
