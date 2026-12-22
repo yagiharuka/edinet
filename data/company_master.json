@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-21T19:52:17.960782+00:00",
+    "generated_at": "2026-12-22T03:20:43.832217+00:00",
     "source": "EDINETコードリスト",
     "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip",
-    "companies": 11492
+    "companies": 11488
   },
   "companies": [
     {
@@ -36813,6 +36813,20 @@
       "corporate_number": "9011101091910"
     },
     {
+      "edinet_code": "E42377",
+      "sec_code": "711A0",
+      "ticker": "711A",
+      "name": "ユニテックフーズ株式会社",
+      "name_en": null,
+      "name_kana": "ユニテックフーズカブシキガイシャ",
+      "listing": "上場",
+      "has_consolidated": "有",
+      "fiscal_year_end": "3月31日",
+      "location": "中央区日本橋小伝馬町１４番４号",
+      "industry": "食料品",
+      "corporate_number": "4010001096719"
+    },
+    {
       "edinet_code": "E38443",
       "sec_code": "71200",
       "ticker": "7120",
@@ -64785,20 +64799,6 @@
       "corporate_number": "9010401120239"
     },
     {
-      "edinet_code": "E10085",
-      "sec_code": null,
-      "ticker": null,
-      "name": "パインブリッジ・インベストメンツ株式会社",
-      "name_en": null,
-      "name_kana": "パインブリッジインベストメンツカブシキガイシャ",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": "千代田区大手町一丁目３番１号ＪＡビル",
-      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
-      "corporate_number": "8010001011855"
-    },
-    {
       "edinet_code": "E12437",
       "sec_code": null,
       "ticker": null,
@@ -67849,20 +67849,6 @@
       "location": "ケイマン諸島、グランド・ケイマン　ＫＹ１－９００５、カマナ・ベイ、ワン・ネクサス・ウェイ、インタートラスト・コーポレート・サービシーズ（ケイマン）リミテッド気付",
       "industry": "外国法人・組合（有価証券報告書等の提出義務者以外）",
       "corporate_number": null
-    },
-    {
-      "edinet_code": "E42377",
-      "sec_code": null,
-      "ticker": null,
-      "name": "ユニテックフーズ株式会社",
-      "name_en": null,
-      "name_kana": "ユニテックフーズカブシキガイシャ",
-      "listing": "非上場",
-      "has_consolidated": "有",
-      "fiscal_year_end": "3月31日",
-      "location": "中央区日本橋小伝馬町１４番４号",
-      "industry": "食料品",
-      "corporate_number": "4010001096719"
     },
     {
       "edinet_code": "E01830",
@@ -82173,20 +82159,6 @@
       "corporate_number": "4010403020920"
     },
     {
-      "edinet_code": "E34662",
-      "sec_code": null,
-      "ticker": null,
-      "name": "合同会社南谷ホールディングス",
-      "name_en": null,
-      "name_kana": "ゴウドウガイシャミナミタニホールディングス",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": "守口市梅町２番１号",
-      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
-      "corporate_number": "9120003013739"
-    },
-    {
       "edinet_code": "E41511",
       "sec_code": null,
       "ticker": null,
@@ -83865,20 +83837,6 @@
       "location": "富山市三熊１９番地２号",
       "industry": "サービス業",
       "corporate_number": "8230001000811"
-    },
-    {
-      "edinet_code": "E10177",
-      "sec_code": null,
-      "ticker": null,
-      "name": "和井田　俶生",
-      "name_en": null,
-      "name_kana": "ワイダ　ヒデオ",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": null,
-      "industry": "個人（組合発行者を除く）",
-      "corporate_number": null
     },
     {
       "edinet_code": "E30559",
@@ -93303,20 +93261,6 @@
       "corporate_number": null
     },
     {
-      "edinet_code": "E11505",
-      "sec_code": null,
-      "ticker": null,
-      "name": "岡本和子",
-      "name_en": null,
-      "name_kana": "オカモトカズコ",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": null,
-      "industry": "個人（組合発行者を除く）",
-      "corporate_number": null
-    },
-    {
       "edinet_code": "E38642",
       "sec_code": null,
       "ticker": null,
@@ -94793,20 +94737,6 @@
       "name": "市川　典男",
       "name_en": null,
       "name_kana": "イチカワ　ノリオ",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": null,
-      "industry": "個人（組合発行者を除く）",
-      "corporate_number": null
-    },
-    {
-      "edinet_code": "E06779",
-      "sec_code": null,
-      "ticker": null,
-      "name": "市川　周作",
-      "name_en": null,
-      "name_kana": "イチカワ　シュウサク",
       "listing": null,
       "has_consolidated": null,
       "fiscal_year_end": null,
@@ -104682,20 +104612,6 @@
       "fiscal_year_end": null,
       "location": null,
       "industry": "個人（組合発行者を除く）",
-      "corporate_number": null
-    },
-    {
-      "edinet_code": "E30986",
-      "sec_code": null,
-      "ticker": null,
-      "name": "松田　元",
-      "name_en": null,
-      "name_kana": "マツダ　ゲン",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": null,
-      "industry": "個人（非居住者）（組合発行者を除く）",
       "corporate_number": null
     },
     {
@@ -117467,6 +117383,20 @@
       "corporate_number": "6340001008696"
     },
     {
+      "edinet_code": "E34662",
+      "sec_code": null,
+      "ticker": null,
+      "name": "株式会社南谷ホールディングス",
+      "name_en": null,
+      "name_kana": "カブシキガイシャミナミタニホールディングス",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "大阪市北区茶屋町８番２１号ジオグランデ梅田１７０２",
+      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": "9120003013739"
+    },
+    {
       "edinet_code": "E24182",
       "sec_code": null,
       "ticker": null,
@@ -120293,20 +120223,6 @@
       "location": "北九州市小倉北区足立３丁目１０－２４",
       "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
       "corporate_number": "9290801018484"
-    },
-    {
-      "edinet_code": "E30173",
-      "sec_code": null,
-      "ticker": null,
-      "name": "株式会社渡神",
-      "name_en": null,
-      "name_kana": "カブシキガイシャトカミ",
-      "listing": "非上場",
-      "has_consolidated": "無",
-      "fiscal_year_end": "6月末日",
-      "location": "福岡市中央区荒戸三丁目３番１９号",
-      "industry": "不動産業",
-      "corporate_number": "7290001061394"
     },
     {
       "edinet_code": "E40654",
@@ -126007,20 +125923,6 @@
       "corporate_number": "5370001004355"
     },
     {
-      "edinet_code": "E35914",
-      "sec_code": null,
-      "ticker": null,
-      "name": "株式会社ＴＴＬリゾーツ",
-      "name_en": null,
-      "name_kana": "カブシキガイシャティーティーエルリゾーツ",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": "港区六本木六丁目１番２０号７Ｆ",
-      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
-      "corporate_number": "1010401150061"
-    },
-    {
       "edinet_code": "E38457",
       "sec_code": null,
       "ticker": null,
@@ -130933,6 +130835,20 @@
       "location": "湖西市白須賀５７３９",
       "industry": "サービス業",
       "corporate_number": "4080401006048"
+    },
+    {
+      "edinet_code": "E42523",
+      "sec_code": null,
+      "ticker": null,
+      "name": "浜本　階生",
+      "name_en": null,
+      "name_kana": "ハマモト　カイセイ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": null,
+      "industry": "個人（組合発行者を除く）",
+      "corporate_number": null
     },
     {
       "edinet_code": "E09807",
@@ -137893,20 +137809,6 @@
       "corporate_number": null
     },
     {
-      "edinet_code": "E36934",
-      "sec_code": null,
-      "ticker": null,
-      "name": "竹尾　昌大",
-      "name_en": null,
-      "name_kana": "タケオ　マサヒロ",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": null,
-      "industry": "個人（組合発行者を除く）",
-      "corporate_number": null
-    },
-    {
       "edinet_code": "E26220",
       "sec_code": null,
       "ticker": null,
@@ -141391,6 +141293,20 @@
       "location": "東京都新宿区西新宿１－２６－２新宿野村ビル３２階",
       "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
       "corporate_number": "1011101080805"
+    },
+    {
+      "edinet_code": "E42418",
+      "sec_code": null,
+      "ticker": null,
+      "name": "袴田　勝宏",
+      "name_en": null,
+      "name_kana": "ハカマタ　カツヒロ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": null,
+      "industry": "個人（組合発行者を除く）",
+      "corporate_number": null
     },
     {
       "edinet_code": "E37548",
@@ -145342,6 +145258,20 @@
     },
     {
       "edinet_code": "E42197",
+      "sec_code": null,
+      "ticker": null,
+      "name": "鈴木　健",
+      "name_en": null,
+      "name_kana": "スズキ　ケン",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": null,
+      "industry": "個人（組合発行者を除く）",
+      "corporate_number": null
+    },
+    {
+      "edinet_code": "E42524",
       "sec_code": null,
       "ticker": null,
       "name": "鈴木　健",
@@ -153349,6 +153279,20 @@
       "corporate_number": null
     },
     {
+      "edinet_code": "E42492",
+      "sec_code": null,
+      "ticker": null,
+      "name": "ＧＭＯ　ＡＩコマースホールディングス株式会社",
+      "name_en": "GMO AI Commerce Holdings, Inc.",
+      "name_kana": "ジーエムオーエーアイコマースホールディングスカブシキガイシャ",
+      "listing": "非上場",
+      "has_consolidated": "有",
+      "fiscal_year_end": "12月末日",
+      "location": "渋谷区桜丘町２６番１号　セルリアンタワー",
+      "industry": "情報・通信業",
+      "corporate_number": null
+    },
+    {
       "edinet_code": "E31055",
       "sec_code": null,
       "ticker": null,
@@ -156340,7 +156284,7 @@
       "listing": null,
       "has_consolidated": null,
       "fiscal_year_end": null,
-      "location": "東京都杉並区久我山五丁目２９番６号",
+      "location": "西東京市谷戸町三丁目１３番５０号",
       "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
       "corporate_number": "7011301031726"
     },
