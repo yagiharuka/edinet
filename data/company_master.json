@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-22T17:36:58.312842+00:00",
+    "generated_at": "2026-12-23T02:25:59.351557+00:00",
     "source": "EDINETコードリスト",
     "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip",
-    "companies": 11493
+    "companies": 11494
   },
   "companies": [
     {
@@ -87997,6 +87997,20 @@
       "corporate_number": "8060005000825"
     },
     {
+      "edinet_code": "E42495",
+      "sec_code": null,
+      "ticker": null,
+      "name": "学校法人光産業創成大学院大学",
+      "name_en": null,
+      "name_kana": "ガッコウホウジンヒカリサンギョウソウセイダイガクインダイガク",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "浜松市中央区呉松町１９５５番１",
+      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": "1080405003226"
+    },
+    {
       "edinet_code": "E40297",
       "sec_code": null,
       "ticker": null,
@@ -93303,20 +93317,6 @@
       "corporate_number": null
     },
     {
-      "edinet_code": "E37371",
-      "sec_code": null,
-      "ticker": null,
-      "name": "岡田　令奈",
-      "name_en": null,
-      "name_kana": "オカダ　レイナ",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": null,
-      "industry": "個人（組合発行者を除く）",
-      "corporate_number": null
-    },
-    {
       "edinet_code": "E39736",
       "sec_code": null,
       "ticker": null,
@@ -93337,20 +93337,6 @@
       "name": "岡田　卓也",
       "name_en": null,
       "name_kana": "オカダ　タクヤ",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": null,
-      "industry": "個人（組合発行者を除く）",
-      "corporate_number": null
-    },
-    {
-      "edinet_code": "E37296",
-      "sec_code": null,
-      "ticker": null,
-      "name": "岡田　吉高",
-      "name_en": null,
-      "name_kana": "オカダ　ヨシタカ",
       "listing": null,
       "has_consolidated": null,
       "fiscal_year_end": null,
@@ -101283,6 +101269,20 @@
       "corporate_number": null
     },
     {
+      "edinet_code": "E42404",
+      "sec_code": null,
+      "ticker": null,
+      "name": "服部　恭之",
+      "name_en": null,
+      "name_kana": "ハットリ　ヤスユキ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": null,
+      "industry": "個人（組合発行者を除く）",
+      "corporate_number": null
+    },
+    {
       "edinet_code": "E08159",
       "sec_code": null,
       "ticker": null,
@@ -106615,20 +106615,6 @@
       "location": "立川市栄町六丁目１番地の１",
       "industry": "小売業",
       "corporate_number": "2012801000159"
-    },
-    {
-      "edinet_code": "E37180",
-      "sec_code": null,
-      "ticker": null,
-      "name": "株式会社おがの",
-      "name_en": null,
-      "name_kana": "カブシキガイシャオガノ",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": "港区三田５丁目７番１２号",
-      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
-      "corporate_number": "3010401162732"
     },
     {
       "edinet_code": "E32909",
@@ -126553,6 +126539,20 @@
       "corporate_number": "2010401125203"
     },
     {
+      "edinet_code": "E42348",
+      "sec_code": null,
+      "ticker": null,
+      "name": "株式会社ｉｎｖｅｓｔｏｒｓ　ｃａｐｉｔａｌ　ｐａｒｔｎｅｒｓ",
+      "name_en": null,
+      "name_kana": "カブシキガイシャインベスターズキャピタルパートナーズ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "港区東麻布一丁目２４番６号",
+      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": "2010401110618"
+    },
+    {
       "edinet_code": "E36006",
       "sec_code": null,
       "ticker": null,
@@ -130437,20 +130437,6 @@
       "name": "河野　恭佑",
       "name_en": null,
       "name_kana": "コウノ　キョウスケ",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": null,
-      "industry": "個人（組合発行者を除く）",
-      "corporate_number": null
-    },
-    {
-      "edinet_code": "E08576",
-      "sec_code": null,
-      "ticker": null,
-      "name": "河野　義勝",
-      "name_en": null,
-      "name_kana": "コウノ　ヨシカツ",
       "listing": null,
       "has_consolidated": null,
       "fiscal_year_end": null,
@@ -145789,6 +145775,20 @@
       "corporate_number": null
     },
     {
+      "edinet_code": "E32898",
+      "sec_code": null,
+      "ticker": null,
+      "name": "鈴木　達夫",
+      "name_en": null,
+      "name_kana": "スズキ　タツオ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": null,
+      "industry": "個人（組合発行者を除く）",
+      "corporate_number": null
+    },
+    {
       "edinet_code": "E25139",
       "sec_code": null,
       "ticker": null,
@@ -156287,6 +156287,20 @@
       "location": "千代田区神田鍛冶町三丁目６番地３",
       "industry": "機械",
       "corporate_number": "4010001174821"
+    },
+    {
+      "edinet_code": "E42362",
+      "sec_code": null,
+      "ticker": null,
+      "name": "ＮＤＩソリューションズ株式会社",
+      "name_en": null,
+      "name_kana": "エヌデイーアイソリユーシヨンズカブシキガイシヤ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "港区三田３－５－２７　住友不動産東京三田サウスタワー",
+      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": "5011101014503"
     },
     {
       "edinet_code": "E00129",
