@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-23T02:25:59.351557+00:00",
+    "generated_at": "2026-12-23T17:27:53.033638+00:00",
     "source": "EDINETコードリスト",
     "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip",
-    "companies": 11494
+    "companies": 11501
   },
   "companies": [
     {
@@ -19448,7 +19448,7 @@
       "listing": "上場",
       "has_consolidated": "無",
       "fiscal_year_end": "3月31日",
-      "location": "渋谷区渋谷三丁目８番１２号",
+      "location": "港区麻布台一丁目３番１号麻布台ヒルズ　森ＪＰ　タワー４８階",
       "industry": "情報・通信業",
       "corporate_number": "6011001106762"
     },
@@ -81193,6 +81193,20 @@
       "corporate_number": "6380001016687"
     },
     {
+      "edinet_code": "E34797",
+      "sec_code": null,
+      "ticker": null,
+      "name": "古井　貴",
+      "name_en": null,
+      "name_kana": "フルイ　タカシ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": null,
+      "industry": "個人（組合発行者を除く）",
+      "corporate_number": null
+    },
+    {
       "edinet_code": "E31869",
       "sec_code": null,
       "ticker": null,
@@ -104349,6 +104363,20 @@
       "corporate_number": null
     },
     {
+      "edinet_code": "E33985",
+      "sec_code": null,
+      "ticker": null,
+      "name": "松本　泰三",
+      "name_en": null,
+      "name_kana": "マツモト　タイゾウ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": null,
+      "industry": "個人（組合発行者を除く）",
+      "corporate_number": null
+    },
+    {
       "edinet_code": "E08664",
       "sec_code": null,
       "ticker": null,
@@ -108421,6 +108449,20 @@
       "location": "渋谷区南平台町３－８",
       "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
       "corporate_number": "8013201011245"
+    },
+    {
+      "edinet_code": "E42585",
+      "sec_code": null,
+      "ticker": null,
+      "name": "株式会社エスケイシー",
+      "name_en": null,
+      "name_kana": "カブシキガイシャエスケイシー",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "渋谷区鶯谷町１４番５ー６０５号",
+      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": "6011001181608"
     },
     {
       "edinet_code": "E39709",
@@ -114516,9 +114558,9 @@
       "edinet_code": "E04939",
       "sec_code": null,
       "ticker": null,
-      "name": "株式会社ベネッセホールディングス",
-      "name_en": "Benesse Holdings, Inc",
-      "name_kana": "カブシキガイシャベネッセホールディングス",
+      "name": "株式会社ベネッセコーポレーション",
+      "name_en": "Benesse Corporation, Inc",
+      "name_kana": "カブシキガイシャベネッセコーポレーション",
       "listing": "非上場",
       "has_consolidated": "有",
       "fiscal_year_end": "3月31日",
@@ -130081,6 +130123,20 @@
       "corporate_number": "9290002038605"
     },
     {
+      "edinet_code": "E42505",
+      "sec_code": null,
+      "ticker": null,
+      "name": "池田貴裕",
+      "name_en": null,
+      "name_kana": "イケダダカヒロ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": null,
+      "industry": "個人（組合発行者を除く）",
+      "corporate_number": null
+    },
+    {
       "edinet_code": "E20848",
       "sec_code": null,
       "ticker": null,
@@ -130311,6 +130367,20 @@
       "name": "河本太郎",
       "name_en": null,
       "name_kana": "カワモトタロウ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": null,
+      "industry": "個人（組合発行者を除く）",
+      "corporate_number": null
+    },
+    {
+      "edinet_code": "E34795",
+      "sec_code": null,
+      "ticker": null,
+      "name": "河村　康宏",
+      "name_en": null,
+      "name_kana": "カワムラ　ヤスヒロ",
       "listing": null,
       "has_consolidated": null,
       "fiscal_year_end": null,
@@ -131879,6 +131949,20 @@
       "name": "渡邉君人",
       "name_en": null,
       "name_kana": "ワタナベキミヒト",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": null,
+      "industry": "個人（組合発行者を除く）",
+      "corporate_number": null
+    },
+    {
+      "edinet_code": "E34796",
+      "sec_code": null,
+      "ticker": null,
+      "name": "渡邊　伸一郎",
+      "name_en": null,
+      "name_kana": "ワタナベ　シンイチロウ",
       "listing": null,
       "has_consolidated": null,
       "fiscal_year_end": null,
@@ -152815,6 +152899,20 @@
       "location": "大阪市東成区神路三丁目８番３６号",
       "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
       "corporate_number": "1120001011859"
+    },
+    {
+      "edinet_code": "E42584",
+      "sec_code": null,
+      "ticker": null,
+      "name": "ＦＦキャピタル株式会社",
+      "name_en": null,
+      "name_kana": "エフエフキャピタルカブシキカイシャ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "渋谷区道玄坂１丁目１０番８号　渋谷道玄坂東急ビル２Ｆ－Ｃ",
+      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": "1011001181307"
     },
     {
       "edinet_code": "E42395",
