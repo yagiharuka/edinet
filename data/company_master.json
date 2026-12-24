@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-23T17:27:53.033638+00:00",
+    "generated_at": "2026-12-24T02:41:14.750063+00:00",
     "source": "EDINETコードリスト",
     "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip",
     "companies": 11501
@@ -30452,7 +30452,7 @@
       "listing": "上場",
       "has_consolidated": "有",
       "fiscal_year_end": "3月31日",
-      "location": "千代田区神田多町二丁目２番地２２",
+      "location": "千代田区神田司町２ー８ー１",
       "industry": "機械",
       "corporate_number": "2010001030563"
     },
@@ -75117,20 +75117,6 @@
       "corporate_number": null
     },
     {
-      "edinet_code": "E35422",
-      "sec_code": null,
-      "ticker": null,
-      "name": "伊藤　康子",
-      "name_en": null,
-      "name_kana": "イトウ　ヤスコ",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": null,
-      "industry": "個人（組合発行者を除く）",
-      "corporate_number": null
-    },
-    {
       "edinet_code": "E32732",
       "sec_code": null,
       "ticker": null,
@@ -76313,20 +76299,6 @@
       "name": "佐藤　嵩大",
       "name_en": null,
       "name_kana": "サトウ　タカヒロ",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": null,
-      "industry": "個人（組合発行者を除く）",
-      "corporate_number": null
-    },
-    {
-      "edinet_code": "E32830",
-      "sec_code": null,
-      "ticker": null,
-      "name": "佐藤　幹雄",
-      "name_en": null,
-      "name_kana": "サトウ　ミキオ",
       "listing": null,
       "has_consolidated": null,
       "fiscal_year_end": null,
@@ -130109,6 +130081,20 @@
       "corporate_number": null
     },
     {
+      "edinet_code": "E42597",
+      "sec_code": null,
+      "ticker": null,
+      "name": "池田　馨",
+      "name_en": null,
+      "name_kana": "イケダ　カオル",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": null,
+      "industry": "個人（組合発行者を除く）",
+      "corporate_number": null
+    },
+    {
       "edinet_code": "E26637",
       "sec_code": null,
       "ticker": null,
@@ -135379,6 +135365,20 @@
       "name": "矢田　峰之",
       "name_en": null,
       "name_kana": "ヤタ　ミネユキ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": null,
+      "industry": "個人（組合発行者を除く）",
+      "corporate_number": null
+    },
+    {
+      "edinet_code": "E42461",
+      "sec_code": null,
+      "ticker": null,
+      "name": "矢花　達也",
+      "name_en": null,
+      "name_kana": "ヤバナ　タツヤ",
       "listing": null,
       "has_consolidated": null,
       "fiscal_year_end": null,
