@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-25T02:36:56.834444+00:00",
+    "generated_at": "2026-12-25T17:16:55.443987+00:00",
     "source": "EDINETコードリスト",
     "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip",
-    "companies": 11507
+    "companies": 11513
   },
   "companies": [
     {
@@ -9774,7 +9774,7 @@
       "listing": "上場",
       "has_consolidated": "有",
       "fiscal_year_end": "3月31日",
-      "location": "千代田区外神田３－１－１６",
+      "location": "品川区北品川六丁目７番２９号",
       "industry": "繊維製品",
       "corporate_number": "4010001008715"
     },
@@ -108180,7 +108180,7 @@
       "listing": null,
       "has_consolidated": null,
       "fiscal_year_end": null,
-      "location": "港区愛宕２丁目５番１号",
+      "location": "中央区銀座５丁目１５番８号",
       "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
       "corporate_number": "2010401050707"
     },
@@ -111915,9 +111915,9 @@
       "name": "株式会社ダイオーズ",
       "name_en": null,
       "name_kana": "カブシキガイシャダイオーズ",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
+      "listing": "非上場",
+      "has_consolidated": "有",
+      "fiscal_year_end": "3月31日",
       "location": "千代田区丸の内一丁目７番１２号",
       "industry": "サービス業",
       "corporate_number": "5010001228626"
@@ -113083,6 +113083,20 @@
       "location": "小平市小川町２丁目１１５７番地の８",
       "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
       "corporate_number": "8010001212461"
+    },
+    {
+      "edinet_code": "E30203",
+      "sec_code": null,
+      "ticker": null,
+      "name": "株式会社ネクストフィールド",
+      "name_en": null,
+      "name_kana": "カブシキカイシャネクストフィールド",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "千代田区神田神保町二丁目１０番３１号　ＩＷビル１Ｆ",
+      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": "7011201011588"
     },
     {
       "edinet_code": "E05179",
@@ -121525,6 +121539,34 @@
       "location": "中央区日本橋蛎殻町一丁目２０番４号",
       "industry": "サービス業",
       "corporate_number": "5010001050435"
+    },
+    {
+      "edinet_code": "E42552",
+      "sec_code": null,
+      "ticker": null,
+      "name": "株式会社長府共済会",
+      "name_en": null,
+      "name_kana": "カブシキカイシャチョウフキョウサイカイ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "下関市長府扇町２番１号",
+      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": "1250001005922"
+    },
+    {
+      "edinet_code": "E42551",
+      "sec_code": null,
+      "ticker": null,
+      "name": "株式会社長府精機",
+      "name_en": null,
+      "name_kana": "カブシキカイシャチョウフセイキ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "下関市長府扇町２番１号",
+      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": "9250001005923"
     },
     {
       "edinet_code": "E03684",
@@ -138453,6 +138495,20 @@
       "corporate_number": null
     },
     {
+      "edinet_code": "E42525",
+      "sec_code": null,
+      "ticker": null,
+      "name": "米山　実香",
+      "name_en": null,
+      "name_kana": "ヨネヤマ　ミカ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": null,
+      "industry": "個人（組合発行者を除く）",
+      "corporate_number": null
+    },
+    {
       "edinet_code": "E35862",
       "sec_code": null,
       "ticker": null,
@@ -146335,6 +146391,20 @@
       "corporate_number": null
     },
     {
+      "edinet_code": "E42550",
+      "sec_code": null,
+      "ticker": null,
+      "name": "長府物産株式会社",
+      "name_en": null,
+      "name_kana": "チョウフブッサンカブシキカイシャ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "下関市長府扇町２番１号",
+      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": "5250001005927"
+    },
+    {
       "edinet_code": "E35292",
       "sec_code": null,
       "ticker": null,
@@ -148567,6 +148637,20 @@
       "name": "高橋敬一",
       "name_en": null,
       "name_kana": "タカハシケイイチ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": null,
+      "industry": "個人（組合発行者を除く）",
+      "corporate_number": null
+    },
+    {
+      "edinet_code": "E42613",
+      "sec_code": null,
+      "ticker": null,
+      "name": "高橋洋一",
+      "name_en": null,
+      "name_kana": "タカハシヨウイチ",
       "listing": null,
       "has_consolidated": null,
       "fiscal_year_end": null,
