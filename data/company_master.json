@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-24T17:22:11.126661+00:00",
+    "generated_at": "2026-12-25T02:36:56.834444+00:00",
     "source": "EDINETコードリスト",
     "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip",
     "companies": 11507
@@ -68131,20 +68131,6 @@
       "corporate_number": null
     },
     {
-      "edinet_code": "E39261",
-      "sec_code": null,
-      "ticker": null,
-      "name": "リアルテックホールディングス株式会社",
-      "name_en": null,
-      "name_kana": "リアルテックホールディングスカブシキガイシャ",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": "墨田区横川１－１６－３",
-      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
-      "corporate_number": "7010601062241"
-    },
-    {
       "edinet_code": "E30578",
       "sec_code": null,
       "ticker": null,
@@ -79359,6 +79345,20 @@
       "corporate_number": null
     },
     {
+      "edinet_code": "E42561",
+      "sec_code": null,
+      "ticker": null,
+      "name": "前田　直己",
+      "name_en": null,
+      "name_kana": "マエダ　ナオミ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": null,
+      "industry": "個人（組合発行者を除く）",
+      "corporate_number": null
+    },
+    {
       "edinet_code": "E41217",
       "sec_code": null,
       "ticker": null,
@@ -82017,6 +82017,20 @@
       "location": "大阪市北区堂島二丁目４番４－６１０号",
       "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
       "corporate_number": "2120003011600"
+    },
+    {
+      "edinet_code": "E42601",
+      "sec_code": null,
+      "ticker": null,
+      "name": "合同会社ベイブライト",
+      "name_en": null,
+      "name_kana": "ゴウドウガイシャベイブライト",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "浦安市美浜１－７－８０５",
+      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": "6040003006902"
     },
     {
       "edinet_code": "E38955",
@@ -97671,20 +97685,6 @@
       "corporate_number": "1122001015773"
     },
     {
-      "edinet_code": "E26926",
-      "sec_code": null,
-      "ticker": null,
-      "name": "日本テレビ放送網株式会社",
-      "name_en": null,
-      "name_kana": "ニホンテレビホウソウモウカブシキガイシャ",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": "港区東新橋１－６－１",
-      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
-      "corporate_number": "3010401099553"
-    },
-    {
       "edinet_code": "E25282",
       "sec_code": null,
       "ticker": null,
@@ -112338,7 +112338,7 @@
       "listing": "非上場",
       "has_consolidated": "有",
       "fiscal_year_end": "3月31日",
-      "location": "千代田区神田神保町１丁目１番１",
+      "location": "千代田区神田神保町一丁目１番１",
       "industry": "卸売業",
       "corporate_number": "5010001023688"
     },
@@ -152201,20 +152201,6 @@
       "corporate_number": "4010001233890"
     },
     {
-      "edinet_code": "E26396",
-      "sec_code": null,
-      "ticker": null,
-      "name": "Ｃａｙｍａｎ　Ｃａｐｉｔａｌ　Ｍａｎａｇｅｍｅｎｔ　ＩＩ，　Ｉｎｃ．",
-      "name_en": null,
-      "name_kana": "ケイマン　キャピタル　マネジメント　ツー　インク",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": "Ｏｎｅ　Ｎｅｘｕｓ　Ｗａｙ，　Ｃａｍａｎａ　Ｂａｙ，　Ｇｒａｎｄ　Ｃａｙｍａｎ　ＫＹ１－９００５，　Ｃａｙｍａｎ　Ｉｓｌａｎｄｓ",
-      "industry": "外国法人・組合（有価証券報告書等の提出義務者以外）",
-      "corporate_number": null
-    },
-    {
       "edinet_code": "E35612",
       "sec_code": null,
       "ticker": null,
@@ -160305,6 +160291,20 @@
       "location": "渋谷区神宮前５ー５２ー２青山オーバルビル７Ｆ",
       "industry": "サービス業",
       "corporate_number": "4011001092468"
+    },
+    {
+      "edinet_code": "E39261",
+      "sec_code": null,
+      "ticker": null,
+      "name": "ＵｎｔｒｏＤ　Ｃａｐｉｔａｌ　Ｊａｐａｎ株式会社",
+      "name_en": null,
+      "name_kana": "アントロッドキャピタルジャパンカブシキガイシャ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "港区虎ノ門２ー２－１　住友不動産虎ノ門タワー１７階",
+      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": "7010601062241"
     },
     {
       "edinet_code": "E41934",
