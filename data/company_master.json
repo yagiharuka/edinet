@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-28T02:10:54.649912+00:00",
+    "generated_at": "2026-12-28T20:56:18.623886+00:00",
     "source": "EDINETコードリスト",
     "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip",
-    "companies": 11513
+    "companies": 11521
   },
   "companies": [
     {
@@ -57108,7 +57108,7 @@
       "listing": null,
       "has_consolidated": null,
       "fiscal_year_end": null,
-      "location": "杉並区久我山５－２９－６",
+      "location": "世田谷区駒沢二丁目２３番１６号",
       "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
       "corporate_number": "8011301018755"
     },
@@ -73171,6 +73171,20 @@
       "corporate_number": null
     },
     {
+      "edinet_code": "E35782",
+      "sec_code": null,
+      "ticker": null,
+      "name": "中野　秀樹",
+      "name_en": null,
+      "name_kana": "ナカノ　ヒデキ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": null,
+      "industry": "個人（組合発行者を除く）",
+      "corporate_number": null
+    },
+    {
       "edinet_code": "E25932",
       "sec_code": null,
       "ticker": null,
@@ -78433,6 +78447,20 @@
       "location": "金沢市桜田町三丁目１０番地",
       "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
       "corporate_number": "6220005008143"
+    },
+    {
+      "edinet_code": "E42614",
+      "sec_code": null,
+      "ticker": null,
+      "name": "公益財団法人ＪＡＣ環境動物保護財団",
+      "name_en": null,
+      "name_kana": "コウエキザイダンホウジンジェイエイシーカンキョウドウブツホゴザイダン",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "千代田区神田神保町１－１０５番地　神保町三井ビルディング１４階",
+      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": "5010005034673"
     },
     {
       "edinet_code": "E41093",
@@ -94759,6 +94787,20 @@
       "corporate_number": null
     },
     {
+      "edinet_code": "E06779",
+      "sec_code": null,
+      "ticker": null,
+      "name": "市川　周作",
+      "name_en": null,
+      "name_kana": "イチカワ　シュウサク",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": null,
+      "industry": "個人（組合発行者を除く）",
+      "corporate_number": null
+    },
+    {
       "edinet_code": "E38783",
       "sec_code": null,
       "ticker": null,
@@ -109515,6 +109557,20 @@
       "corporate_number": "3011002023704"
     },
     {
+      "edinet_code": "E30055",
+      "sec_code": null,
+      "ticker": null,
+      "name": "株式会社キーストーン・パートナース",
+      "name_en": null,
+      "name_kana": "カブシキガイシャキーストーンパートナース",
+      "listing": "非上場",
+      "has_consolidated": "無",
+      "fiscal_year_end": "12月31日",
+      "location": "千代田区大手町一丁目２番１号",
+      "industry": "証券、商品先物取引業",
+      "corporate_number": "4010001134610"
+    },
+    {
       "edinet_code": "E05650",
       "sec_code": null,
       "ticker": null,
@@ -111473,6 +111529,20 @@
       "location": "世田谷区成城五丁目１０番１０号",
       "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
       "corporate_number": "5011002030384"
+    },
+    {
+      "edinet_code": "E42323",
+      "sec_code": null,
+      "ticker": null,
+      "name": "株式会社スリーシェイク",
+      "name_en": null,
+      "name_kana": "カブシキカイシャスリーシェイク",
+      "listing": "非上場",
+      "has_consolidated": "無",
+      "fiscal_year_end": "12月31日",
+      "location": "中央区銀座八丁目２１番１号　住友不動産汐留浜離宮ビル７階",
+      "industry": "情報・通信業",
+      "corporate_number": "5011001103678"
     },
     {
       "edinet_code": "E38544",
@@ -116415,6 +116485,20 @@
       "location": "中央区日本橋茅場町一丁目６番１７号",
       "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
       "corporate_number": "7010001099586"
+    },
+    {
+      "edinet_code": "E42455",
+      "sec_code": null,
+      "ticker": null,
+      "name": "株式会社ヴィタ",
+      "name_en": null,
+      "name_kana": "カブシキガイシャヴィタ",
+      "listing": "非上場",
+      "has_consolidated": "有",
+      "fiscal_year_end": "1月31日",
+      "location": "大阪市北区堂島浜一丁目１番２７号",
+      "industry": "不動産業",
+      "corporate_number": "2120001142579"
     },
     {
       "edinet_code": "E05540",
@@ -130591,6 +130675,20 @@
       "name": "河野　恭佑",
       "name_en": null,
       "name_kana": "コウノ　キョウスケ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": null,
+      "industry": "個人（組合発行者を除く）",
+      "corporate_number": null
+    },
+    {
+      "edinet_code": "E08576",
+      "sec_code": null,
+      "ticker": null,
+      "name": "河野　義勝",
+      "name_en": null,
+      "name_kana": "コウノ　ヨシカツ",
       "listing": null,
       "has_consolidated": null,
       "fiscal_year_end": null,
@@ -157981,6 +158079,20 @@
       "location": "香港、セントラル、ワン・コンノート・プレイス、ジャーディン・ハウス、３０階",
       "industry": "外国法人・組合（有価証券報告書等の提出義務者以外）",
       "corporate_number": null
+    },
+    {
+      "edinet_code": "E42549",
+      "sec_code": null,
+      "ticker": null,
+      "name": "ＲｅＤｉｇｉｔａｌ株式会社",
+      "name_en": null,
+      "name_kana": "リデジタルカブシキカイシャ",
+      "listing": null,
+      "has_consolidated": null,
+      "fiscal_year_end": null,
+      "location": "港区六本木１丁目９番９号　六本木ファーストビル１４階",
+      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
+      "corporate_number": "7010401196074"
     },
     {
       "edinet_code": "E41685",
