@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-28T20:56:18.623886+00:00",
+    "generated_at": "2026-12-29T04:13:44.351156+00:00",
     "source": "EDINETコードリスト",
     "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip",
-    "companies": 11521
+    "companies": 11509
   },
   "companies": [
     {
@@ -73269,20 +73269,6 @@
       "corporate_number": "4220001015673"
     },
     {
-      "edinet_code": "E37394",
-      "sec_code": null,
-      "ticker": null,
-      "name": "丸尾　治男",
-      "name_en": null,
-      "name_kana": "マルオ　ハルオ",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": null,
-      "industry": "個人（組合発行者を除く）",
-      "corporate_number": null
-    },
-    {
       "edinet_code": "E32025",
       "sec_code": null,
       "ticker": null,
@@ -73807,20 +73793,6 @@
       "name": "乾　伸行",
       "name_en": null,
       "name_kana": "イヌイ　ノブユキ",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": null,
-      "industry": "個人（組合発行者を除く）",
-      "corporate_number": null
-    },
-    {
-      "edinet_code": "E37326",
-      "sec_code": null,
-      "ticker": null,
-      "name": "亀井　信吾",
-      "name_en": null,
-      "name_kana": "カメイ　シンゴ",
       "listing": null,
       "has_consolidated": null,
       "fiscal_year_end": null,
@@ -74387,20 +74359,6 @@
       "location": null,
       "industry": "個人（組合発行者を除く）",
       "corporate_number": null
-    },
-    {
-      "edinet_code": "E37267",
-      "sec_code": null,
-      "ticker": null,
-      "name": "井上不動産有限会社",
-      "name_en": null,
-      "name_kana": "イノウエフドウサンユウゲンガイシャ",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": "姫路市五軒邸二丁目１２８番地",
-      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
-      "corporate_number": "5140002047500"
     },
     {
       "edinet_code": "E36236",
@@ -94045,20 +94003,6 @@
       "corporate_number": null
     },
     {
-      "edinet_code": "E33718",
-      "sec_code": null,
-      "ticker": null,
-      "name": "峯村　剛",
-      "name_en": null,
-      "name_kana": "ミネムラ　ツヨシ",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": null,
-      "industry": "個人（組合発行者を除く）",
-      "corporate_number": null
-    },
-    {
       "edinet_code": "E40520",
       "sec_code": null,
       "ticker": null,
@@ -96703,20 +96647,6 @@
       "location": "大阪市福島区野田六丁目２番３９号",
       "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
       "corporate_number": "3120001035377"
-    },
-    {
-      "edinet_code": "E37179",
-      "sec_code": null,
-      "ticker": null,
-      "name": "政木　喜仁",
-      "name_en": null,
-      "name_kana": "マサキ　ヨシヒト",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": null,
-      "industry": "個人（組合発行者を除く）",
-      "corporate_number": null
     },
     {
       "edinet_code": "E07903",
@@ -103339,20 +103269,6 @@
       "location": "江東区青海一丁目２番１号",
       "industry": "陸運業",
       "corporate_number": "3010601023924"
-    },
-    {
-      "edinet_code": "E34504",
-      "sec_code": null,
-      "ticker": null,
-      "name": "東京貴宝取引先持株会　理事長　近藤　誠",
-      "name_en": null,
-      "name_kana": "トウキョウキホウトリヒキサキモチカブカイ　リジチョウ　コンドウ　マコト",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": null,
-      "industry": "個人（組合発行者を除く）",
-      "corporate_number": null
     },
     {
       "edinet_code": "E02893",
@@ -140959,20 +140875,6 @@
       "corporate_number": null
     },
     {
-      "edinet_code": "E37405",
-      "sec_code": null,
-      "ticker": null,
-      "name": "藤原　寛",
-      "name_en": null,
-      "name_kana": "フジワラ　ヒロシ",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": null,
-      "industry": "個人（組合発行者を除く）",
-      "corporate_number": null
-    },
-    {
       "edinet_code": "E38868",
       "sec_code": null,
       "ticker": null,
@@ -148463,20 +148365,6 @@
       "corporate_number": null
     },
     {
-      "edinet_code": "E37298",
-      "sec_code": null,
-      "ticker": null,
-      "name": "高木　毅",
-      "name_en": null,
-      "name_kana": "タカギ　ツヨシ",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": null,
-      "industry": "個人（組合発行者を除く）",
-      "corporate_number": null
-    },
-    {
       "edinet_code": "E25464",
       "sec_code": null,
       "ticker": null,
@@ -148623,20 +148511,6 @@
       "name": "高橋　淳也",
       "name_en": null,
       "name_kana": "タカハシ　ジュンヤ",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": null,
-      "industry": "個人（組合発行者を除く）",
-      "corporate_number": null
-    },
-    {
-      "edinet_code": "E37327",
-      "sec_code": null,
-      "ticker": null,
-      "name": "高橋　直也",
-      "name_en": null,
-      "name_kana": "タカハシ　ナオヤ",
       "listing": null,
       "has_consolidated": null,
       "fiscal_year_end": null,
@@ -150359,20 +150233,6 @@
       "name": "齋藤　敬一郎",
       "name_en": null,
       "name_kana": "サイトウ　ケイイチロウ",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": null,
-      "industry": "個人（組合発行者を除く）",
-      "corporate_number": null
-    },
-    {
-      "edinet_code": "E32115",
-      "sec_code": null,
-      "ticker": null,
-      "name": "齋藤　邦彦",
-      "name_en": null,
-      "name_kana": "サイトウ　クニヒコ",
       "listing": null,
       "has_consolidated": null,
       "fiscal_year_end": null,
@@ -152857,20 +152717,6 @@
       "location": "文京区本郷四丁目１６番６号天翔オフィス後楽園２１４号室",
       "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
       "corporate_number": "4010003042596"
-    },
-    {
-      "edinet_code": "E34317",
-      "sec_code": null,
-      "ticker": null,
-      "name": "Ｄｒａｐｅｒ　Ｎｅｘｕｓ　Ｖｅｎｔｕｒｅ　Ｐａｒｔｎｅｒｓ　ＩＩ，　ＬＬＣ",
-      "name_en": null,
-      "name_kana": "ドレイパー　ネクサス　ベンチャー　パートナーズ　ツー　エルエルシー",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": "６１５　Ｓｏｕｔｈ　ＤｕＰｏｎｔ　Ｈｉｇｈｗａｙ，　Ｄｏｖｅｒ，　Ｃｏｕｎｔｙ　ｏｆ　Ｋｅｎｔ，　ＤＥ　１９９０１，　Ｕ．Ｓ．Ａ．",
-      "industry": "外国法人・組合（有価証券報告書等の提出義務者以外）",
-      "corporate_number": null
     },
     {
       "edinet_code": "E32791",
@@ -159549,20 +159395,6 @@
       "location": "千代田区丸の内一丁目９番２号",
       "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
       "corporate_number": null
-    },
-    {
-      "edinet_code": "E37162",
-      "sec_code": null,
-      "ticker": null,
-      "name": "ＴＣＳアライアンス株式会社",
-      "name_en": null,
-      "name_kana": "ティシィエスアライアンスカブシキカイシャ",
-      "listing": null,
-      "has_consolidated": null,
-      "fiscal_year_end": null,
-      "location": "中央区日本橋本町四丁目８番１４号",
-      "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
-      "corporate_number": "1010001221246"
     },
     {
       "edinet_code": "E06676",
