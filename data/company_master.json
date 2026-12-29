@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-29T04:13:44.351156+00:00",
+    "generated_at": "2026-12-29T18:10:05.501403+00:00",
     "source": "EDINETコードリスト",
     "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip",
     "companies": 11509
@@ -33050,9 +33050,9 @@
       "edinet_code": "E23871",
       "sec_code": "66290",
       "ticker": "6629",
-      "name": "テクノホライゾン株式会社",
+      "name": "ＥＬＭＯ株式会社",
       "name_en": null,
-      "name_kana": "テクノホライゾンカブシキカイシャ",
+      "name_kana": "エルモカブシキカイシャ",
       "listing": "上場",
       "has_consolidated": "有",
       "fiscal_year_end": "3月31日",
